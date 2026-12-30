@@ -165,7 +165,7 @@ public class UnifiedForm : Form {
                 int col=(i%2)*2,row=i/2;directConvertPanel.Controls.Add(lbl,col,row);directConvertPanel.Controls.Add(c,col+1,row);
             }
             fileConvertPanel.Visible=false;directConvertPanel.Visible=true;directConvertPanel.BringToFront();
-            body.RowStyles[body.GetRow(romTrialConversion)].Height=112;
+            body.RowStyles[body.GetRow(romTrialConversion)].Height=88;
         } else {
             foreach(var x in directControlLocations.ToArray())fileConvertPanel.Controls.Add(x.Key,x.Value.Column,x.Value.Row);
             directControlLocations.Clear();fileConvertPanel.Visible=true;directConvertPanel.Visible=false;fileConvertPanel.BringToFront();
@@ -371,7 +371,7 @@ public class UnifiedForm : Form {
         Field(quick,0,1,"audiofile",PathBox(audioFile,false,delegate { return "Audio|*.wav;*.flac;*.mp3;*.m4a|All files|*.*"; }));
         Button quickApply=ButtonFor("apply",delegate { ApplyDetail(); }); quickApply.Dock=DockStyle.Left;
         quick.Controls.Add(quickApply,1,1);
-        trackPanel.Controls.Add(quick,0,2); romTrialTracks=Group("tracks",trackPanel,340);
+        trackPanel.Controls.Add(quick,0,2); romTrialTracks=Group("tracks",trackPanel,364);
 
         TableLayoutPanel detail=Fields(6);
         Field(detail,0,0,"localid",id); Field(detail,0,1,"number",number);
@@ -409,8 +409,7 @@ public class UnifiedForm : Form {
         advancedButton=ButtonFor("advanced",delegate { ToggleAdvanced(); }); convert.Controls.Add(advancedButton,0,5); convert.SetColumnSpan(advancedButton,2);
         Field(convert,5,1,"startframe",commonStart); Field(convert,5,2,"endframe",commonEnd);
         romTrialConversion=Group("conversion",convert,184);
-        fileConvertPanel=convert;directConvertPanel=Fields(3);
-        var nativeNote=LabelFor("romtrial-format-note");directConvertPanel.Controls.Add(nativeNote,0,2);directConvertPanel.SetColumnSpan(nativeNote,4);
+        fileConvertPanel=convert;directConvertPanel=Fields(2);
         romTrialConversion.Controls.Add(directConvertPanel);directConvertPanel.Visible=false;
 
         TableLayoutPanel per=Fields(4);

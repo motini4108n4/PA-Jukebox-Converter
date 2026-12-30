@@ -86,7 +86,6 @@ public static class Language {
         {"romtrial-edition",new[]{"選択した作品とWADの種類が一致する必要があります。","The selected edition must match the WAD.","선택한 버전과 WAD가 일치해야 합니다.","所选版本必须与WAD一致。","所選版本必須與WAD一致。"}},
         {"romtrial-missing",new[]{"実行環境が見つかりません。","Required runtime missing.","실행 환경을 찾을 수 없습니다.","找不到运行环境。","找不到執行環境。"}},
 
-        {"romtrial-format-note",new[]{"原音32kHz・16bit・ステレオ。1はループ単位、2/3は原音の連続周回。MP3は非可逆。","Native 32 kHz, 16-bit stereo. 1: loop unit; 2/3: consecutive native passes. MP3 is lossy.","원음 32kHz, 16비트 스테레오. 1: 루프 단위, 2/3: 연속 재생. MP3는 손실.","原声32kHz、16位立体声。1为循环单位，2/3为连续播放。MP3有损。","原聲32kHz、16位元立體聲。1為循環單位，2/3為連續播放。MP3有損。"}},
         {"romtrial-ja",new[]{"曲名は日本語で表示します。","Titles are displayed in Japanese.","곡명은 일본어로 표시합니다.","曲名以日语显示。","曲名以日語顯示。"}},
         {"romtrial-output",new[]{"出力フォルダ:","Output folder:","출력 폴더:","输出文件夹：","輸出資料夾："}},
         {"record",new[]{"ゲーム録音","Game recording","게임 녹음","游戏录音","遊戲錄音"}},

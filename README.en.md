@@ -10,7 +10,7 @@ A Windows x64 soundtrack conversion tool for Pokémon Mystery Dungeon: Adventure
 
 Preview tracks, edit titles, and save or load the title table. I created the title table; not every name is an official title. Japanese titles are shown when translations are unavailable.
 
-ROM extraction preserves native 32 kHz, 16-bit stereo. Loop count 1 is a loop unit; 2/3 are consecutive native passes. Some tracks require two actual passes for a single loop unit. Loop positions are embedded in FLAC and recorded in result JSON for other formats. MP3 is lossy.
+Loop count 1 is a loop unit; 2/3 are consecutive native passes. Some tracks require two actual passes for a single loop unit. Loop positions are embedded in FLAC and recorded in result JSON for other formats. MP3 is lossy.
 
 ## Requirements
 
