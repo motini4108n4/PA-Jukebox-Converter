@@ -289,13 +289,12 @@ public class UnifiedForm : Form {
         body.Dock=DockStyle.Top; body.AutoSize=true; body.AutoSizeMode=AutoSizeMode.GrowAndShrink; body.ColumnCount=1;
         body.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100)); scroll.Controls.Add(body);
 
-        TableLayoutPanel basic=Fields(3);basicPanel=basic;
+        TableLayoutPanel basic=Fields(2);basicPanel=basic;
         Choices(mode,new[]{"files","romtrial"},1); Field(basic,0,0,"source",mode);
         Field(basic,0,1,"output",PathBox(output,true,null));
         Field(basic,1,0,"input",PathBox(input,true,null));
         Field(basic,1,1,"wad",PathBox(wad,false,delegate { return "WAD|*.wad|All files|*.*"; }));
-        basic.Controls.Add(editionInfo,0,2); basic.SetColumnSpan(editionInfo,4);
-        Group("basic",basic,124);
+        Group("basic",basic,96);
 
         TableLayoutPanel rec=Fields(6);
         Choices(bank,new[]{"filteroff","filterbank","filtermenu","filterbeach"},0);
@@ -372,7 +371,7 @@ public class UnifiedForm : Form {
         Field(quick,0,1,"audiofile",PathBox(audioFile,false,delegate { return "Audio|*.wav;*.flac;*.mp3;*.m4a|All files|*.*"; }));
         Button quickApply=ButtonFor("apply",delegate { ApplyDetail(); }); quickApply.Dock=DockStyle.Left;
         quick.Controls.Add(quickApply,1,1);
-        trackPanel.Controls.Add(quick,0,2); romTrialTracks=Group("tracks",trackPanel,288);
+        trackPanel.Controls.Add(quick,0,2); romTrialTracks=Group("tracks",trackPanel,340);
 
         TableLayoutPanel detail=Fields(6);
         Field(detail,0,0,"localid",id); Field(detail,0,1,"number",number);
@@ -420,8 +419,6 @@ public class UnifiedForm : Form {
         
         Field(per,2,0,"oneshot",oneShot); Field(per,2,1,"oneshot-evidence",oneShotEvidence);
         Field(per,3,0,"runtime-review",runtimeLoopReview);
-        Label warning=new Label { Dock=DockStyle.Fill,AutoSize=false,ForeColor=Color.DarkGoldenrod,Padding=new Padding(4) };
-        Labelled(warning,"notice"); int row=body.RowCount++; body.RowStyles.Add(new RowStyle(SizeType.Absolute,45)); body.Controls.Add(warning,0,row);
         AdvancedGroup("record-advanced",rec,225); AdvancedGroup("edit",detail,222); AdvancedGroup("pertrack",per,164);
 
         TableLayoutPanel foot=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=3 };
@@ -850,9 +847,8 @@ public class UnifiedForm : Form {
     void SelectAll(bool use) { if(!TryCommit()) return; foreach(TrackRow t in tracks) t.Use=use; RefreshGrid(); }
     void UpdateMode() {
         ApplyComposerDefault();
-        Labelled(editionInfo,Edition=="WPAJ"?"edition-storm-note":"edition-inferred-note");
         bool trial=mode.SelectedIndex==1, record=false;
-        SwitchDirect(trial);ArrangeDirectLayout(trial);foreach(var item in labels.ToArray())if(item.Value=="notice"||item.Value=="romtrial-direct-notice")Labelled(item.Key,trial?"romtrial-direct-notice":"notice");
+        SwitchDirect(trial);ArrangeDirectLayout(trial);
         if(romTrialTracks!=null)romTrialTracks.Enabled=true;
         if(romTrialConversion!=null)romTrialConversion.Enabled=true;
         foreach(var item in labels.ToArray()) if(item.Key is Button) {
@@ -869,7 +865,6 @@ public class UnifiedForm : Form {
         sceneSource.Parent.Enabled=record && bank.SelectedIndex>=2;
         candidateCrop.Enabled=record && bank.SelectedIndex>=2;
         videoProbe.Enabled=record && bank.SelectedIndex>=2;
-        if(trial && Edition=="WPAJ") Labelled(editionInfo,"romtrial-note");
     }
     void UpdateScope() {
         bool trial=mode.SelectedIndex==1,per=scope.SelectedIndex==1; commonStart.Enabled=!per&&!trial; commonEnd.Enabled=!per&&!trial;

@@ -14,8 +14,7 @@ public static class Language {
     {"tmd",new[]{"対応 title.tmd（任意）","Matching title.tmd (optional)","대응 title.tmd (선택)","对应 title.tmd（可选）","對應 title.tmd（選填）"}},
     {"parent-app",new[]{"分離元 APP（任意）","Parent APP (optional)","원본 APP (선택)","来源 APP（可选）","來源 APP（選填）"}},
     {"edition-clear",new[]{"作品を変える前に曲一覧を空にしてください。","Clear the track list before changing editions.","작품 변경 전에 곡 목록을 비워 주세요.","切换版本前请清空曲目列表。","切換版本前請清空曲目清單。"}},
-        {"edition-storm-note",new[]{"嵐：ROM抽出・音声ファイル変換に対応。","Storm: ROM extraction and audio file conversion.","폭풍: ROM 추출 및 오디오 변환.","岚：支持 ROM 提取与音频转换。","嵐：支援 ROM 擷取與音訊轉換。"}},
-        {"edition-inferred-note",new[]{"炎・光：WAD読み込み対応。実ROMによる抽出は未確認。","Flame/Light: WAD input; extraction not tested using original ROMs.","불꽃·빛: WAD 입력, 실제 ROM 추출 미검증.","炎、光：支持WAD读取，未用原版ROM测试提取。","炎、光：支援WAD讀取，未用原版ROM測試擷取。"}},
+
     {"oneshot",new[]{"非ループ確定","Verified one-shot","비루프 확정","已确认非循环","已確認非循環"}},
     {"oneshot-evidence",new[]{"非ループの確認根拠","One-shot evidence","비루프 확인 근거","非循环确认依据","非循環確認依據"}},
     {"runtime-review",new[]{"実行時ループ確認JSON（任意）","Runtime loop review JSON (optional)","실행 루프 검토 JSON (선택)","运行时循环审核 JSON（可选）","執行時循環審核 JSON（選填）"}},
@@ -83,10 +82,10 @@ public static class Language {
         {"source",new[]{"入力方法","Input method","입력 방식","输入方式","輸入方式"}},
         {"files",new[]{"音声ファイル","Audio files","오디오 파일","音频文件","音訊檔案"}},
         {"romtrial",new[]{"ROMから抽出","ROM extraction","ROM 추출","ROM 提取","ROM 擷取"}},
-        {"romtrial-note",new[]{"嵐の対応WAD：BGM30曲、4形式。","Supported Storm WAD: 30 BGM tracks, 4 formats.","지원되는 폭풍 WAD: BGM 30곡, 4형식.","支持的岚版WAD：30首BGM，4种格式。","支援的嵐版WAD：30首BGM，4種格式。"}},
+
         {"romtrial-edition",new[]{"選択した作品とWADの種類が一致する必要があります。","The selected edition must match the WAD.","선택한 버전과 WAD가 일치해야 합니다.","所选版本必须与WAD一致。","所選版本必須與WAD一致。"}},
         {"romtrial-missing",new[]{"実行環境が見つかりません。","Required runtime missing.","실행 환경을 찾을 수 없습니다.","找不到运行环境。","找不到執行環境。"}},
-        {"romtrial-direct-notice",new[]{"非ループ曲の末尾の無音は0.25秒まで短縮します。","Trailing digital silence in non-looping tracks is limited to 0.25 seconds.","비루프 곡 끝의 무음을 0.25초까지 줄입니다.","非循环曲目末尾数字静音缩短至0.25秒。","非循環曲目末尾數位靜音縮短至0.25秒。"}},
+
         {"romtrial-format-note",new[]{"原音32kHz・16bit・ステレオ。1はループ単位、2/3は原音の連続周回。MP3は非可逆。","Native 32 kHz, 16-bit stereo. 1: loop unit; 2/3: consecutive native passes. MP3 is lossy.","원음 32kHz, 16비트 스테레오. 1: 루프 단위, 2/3: 연속 재생. MP3는 손실.","原声32kHz、16位立体声。1为循环单位，2/3为连续播放。MP3有损。","原聲32kHz、16位元立體聲。1為循環單位，2/3為連續播放。MP3有損。"}},
         {"romtrial-ja",new[]{"曲名は日本語で表示します。","Titles are displayed in Japanese.","곡명은 일본어로 표시합니다.","曲名以日语显示。","曲名以日語顯示。"}},
         {"romtrial-output",new[]{"出力フォルダ:","Output folder:","출력 폴더:","输出文件夹：","輸出資料夾："}},
