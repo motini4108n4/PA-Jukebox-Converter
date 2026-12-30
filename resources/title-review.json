@@ -1,0 +1,305 @@
+{
+  "scope": "Title candidates only; no game ID, scene or loop verification.",
+  "entries": [
+    {
+      "catalog_id": "sequence-ev_ed",
+      "selector_index": 1,
+      "title_ja": "このクッキーは、あんたにやるよ",
+      "status": "user_name_confirmed",
+      "evidence": "User-selected listening name; not an official title.",
+      "fire_wiki_candidate": "このクッキーは、あんたにやるよ",
+      "light_wiki_candidate": "このクッキーは、あんたにやるよ",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-sys_map",
+      "selector_index": 2,
+      "title_ja": "ポケモンビーチ",
+      "status": "user_listening_confirmed",
+      "evidence": "User-selected listening name; not an official title.",
+      "fire_wiki_candidate": "ポケモンビレッジ",
+      "light_wiki_candidate": "ポケモンガーデン",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_mount",
+      "selector_index": 3,
+      "title_ja": "くもがくれのいわば（B8-B15F）",
+      "status": "static_candidate",
+      "evidence": "炎:4 チョコレートやま(13-19F) (7階) | 嵐:36 くもがくれのいわば(B8-B15F) (8階) | 光:70 チョコレートづか(13-19F) (7階) | 炎:5 たからだにへのみち(B21-B24F) (4階) | 嵐:37 チョコレートじま(13-19F) (7階) | 光:71 たからじまへのみち(B21-24F) (4階) | 嵐追加使用候補: チョコレートじま（13-19F）",
+      "fire_wiki_candidate": "チョコレートやま（13-19F）",
+      "light_wiki_candidate": "チョコレートづか（13-19F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_mount_1",
+      "selector_index": 4,
+      "title_ja": "かいきないわば（9-16F）",
+      "status": "user_name_confirmed",
+      "evidence": "嵐 ID43 rule86/87/88、階数表記・他地域実ROM未検証",
+      "fire_wiki_candidate": "ゆうやけのいわば（B8-B15F）",
+      "light_wiki_candidate": "チョコレートづか（7-12F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_mount_2",
+      "selector_index": 5,
+      "title_ja": "かいきないわば（17-24F）",
+      "status": "user_name_confirmed",
+      "evidence": "嵐 ID43 rule86/87/88、階数表記・他地域実ROM未検証",
+      "fire_wiki_candidate": "チョコレートやま（7-12F）",
+      "light_wiki_candidate": "こもれびのいわば（B8-B15F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_forest",
+      "selector_index": 6,
+      "title_ja": "あやしのおか",
+      "status": "static_candidate",
+      "evidence": "炎:1 あやしのもり (7階) | 嵐:34 あやしのおか (7階) | 光:71 たからじまへのみち(B13-B20F) (8階) | 嵐:36 くもがくれのいわば(B1-B7F) (7階) | 嵐追加使用候補: くもがくれのいわば（B1-B7F）",
+      "fire_wiki_candidate": "あやしのもり",
+      "light_wiki_candidate": "たからじまへのみち（B13-B20F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_forest_1",
+      "selector_index": 7,
+      "title_ja": "かいきないわば（1-8F）",
+      "status": "user_name_confirmed",
+      "evidence": "嵐 ID43 rule86/87/88、階数表記・他地域実ROM未検証",
+      "fire_wiki_candidate": "ウキウキそうげん（6-11F）",
+      "light_wiki_candidate": "キラキラそうげん（6-11F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_forest_2",
+      "selector_index": 8,
+      "title_ja": "ワクワクそうげん（6-11F）",
+      "status": "user_requested_first_dungeon_name",
+      "evidence": "ID35 6–11F、ID38 13–20F、ID47 1–5F; 6F ID14",
+      "fire_wiki_candidate": "たからだにへのみち（B6-B12F）",
+      "light_wiki_candidate": "あやしのたに",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_grassy",
+      "selector_index": 9,
+      "title_ja": "ワクワクそうげん（1-5F）",
+      "status": "static_candidate",
+      "evidence": "炎:3 ゆうやけのいわば(B1-B7F) (7階) | 嵐:35 ワクワクそうげん(1-5F) (5階) | 光:71 たからじまへのみち(B1-B5F) (5階)",
+      "fire_wiki_candidate": "ゆうやけのいわば（B1-B7F）",
+      "light_wiki_candidate": "たからじまへのみち（B1-B5F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_grassy_1",
+      "selector_index": 10,
+      "title_ja": "たからやまへのみち（1-5F）",
+      "status": "static_candidate",
+      "evidence": "炎:2 ウキウキそうげん(1-5F) (5階) | 嵐:38 たからやまへのみち(1-5F) (5階) | 光:80 こおりのおか (6階)",
+      "fire_wiki_candidate": "ウキウキそうげん（1-5F）",
+      "light_wiki_candidate": "こおりのおか",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_grassy_2",
+      "selector_index": 11,
+      "title_ja": "チョコレートじま（7-12F）",
+      "status": "static_candidate",
+      "evidence": "炎:5 たからだにへのみち(B13-B20F) (8階) | 嵐:37 チョコレートじま(7-12F) (6階) | 光:68 キラキラそうげん(1-5F) (5階)",
+      "fire_wiki_candidate": "たからだにへのみち（B13-B20F）",
+      "light_wiki_candidate": "キラキラそうげん（1-5F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_sea",
+      "selector_index": 12,
+      "title_ja": "チョコレートじま（1-6F）",
+      "status": "static_candidate",
+      "evidence": "炎:7 ルビーのみずうみ(B1-B6F) (6階) | 嵐:37 チョコレートじま(1-6F) (6階) | 光:73 キララのみずうみ(B1-B6F) (6階) | 嵐:38 たからやまへのみち(6-12F) (7階) | 嵐追加使用候補: たからやまへのみち（6-12F）",
+      "fire_wiki_candidate": "ルビーのみずうみ（B1-B6F）",
+      "light_wiki_candidate": "キララのみずうみ（B1-B6F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_sea_1",
+      "selector_index": 13,
+      "title_ja": "ヒスイのみずうみ（B1-B6F）",
+      "status": "static_candidate",
+      "evidence": "炎:14 ぬまのたに (6階) | 嵐:40 ヒスイのみずうみ(B1-B6F) (6階) | 光:73 キララのみずうみ(B7-B12F) (6階) | 炎:5 たからだにへのみち(B1-B5F) (5階) | 光:70 チョコレートづか(1-6F) (6階)",
+      "fire_wiki_candidate": "ぬまのたに",
+      "light_wiki_candidate": "キララのみずうみ（B7-B12F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_sea_2",
+      "selector_index": 14,
+      "title_ja": "ヒスイのみずうみ（B7-B12F）",
+      "status": "static_candidate",
+      "evidence": "炎:7 ルビーのみずうみ(B7-B12F) (6階) | 嵐:40 ヒスイのみずうみ(B7-B12F) (6階) | 光:71 たからじまへのみち(B6F-B12F) (7階) | 嵐:38 たからやまへのみち(21-24F) (4階) | 嵐追加使用候補: たからやまへのみち（21-24F）",
+      "fire_wiki_candidate": "ルビーのみずうみ（B7-B12F）",
+      "light_wiki_candidate": "たからじまへのみち（B6F-B12F）",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-ev_op",
+      "selector_index": 15,
+      "title_ja": "タイトル",
+      "status": "static_candidate",
+      "evidence": "native 80192194 が名前付き ev_op を要求。既存起動時タイトル画面に近接した観測。",
+      "fire_wiki_candidate": "タイトル",
+      "light_wiki_candidate": "タイトル",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-endroll",
+      "selector_index": 16,
+      "title_ja": "エンディング",
+      "status": "static_candidate",
+      "evidence": "event06.fsb:EVT.ENDING_07、native 801ADD9C endroll呼出。",
+      "fire_wiki_candidate": "エンディング",
+      "light_wiki_candidate": "エンディング",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-ev_1",
+      "selector_index": 17,
+      "title_ja": "ステキなたべもの",
+      "status": "user_name_confirmed",
+      "evidence": "User-selected listening name; not an official title.",
+      "fire_wiki_candidate": "ステキなたべもの",
+      "light_wiki_candidate": "ステキなたべもの",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-ev_2",
+      "selector_index": 18,
+      "title_ja": "お…おいしい！",
+      "status": "static_candidate",
+      "evidence": "event04_1.fsb @70432 の直前に食事SE停止、ツボツボの驚き/跳躍、直後会話。event05.fsbにも呼出。",
+      "fire_wiki_candidate": "お…おいしい！",
+      "light_wiki_candidate": "お…おいしい！",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-ev_3",
+      "selector_index": 19,
+      "title_ja": "ヤドキングちょうろうたおれる",
+      "status": "user_name_confirmed",
+      "evidence": "event03.fsb EVT.TOTEMPOLE_04 down motion + SE_PW_EV_DOWN, fade, PlayBGM(ev_3); local gmm.txt 15342-15378 mock ending; Wiki provisional title. User confirmed editorial name 2026-12-29 00:20 JST.",
+      "fire_wiki_candidate": "ヤドキングたおれる",
+      "light_wiki_candidate": "ヤドキングたおれる",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-ev_4",
+      "selector_index": 20,
+      "title_ja": "ぶじでよかったね",
+      "status": "user_name_confirmed",
+      "evidence": "User-selected listening name; not an official title.",
+      "fire_wiki_candidate": "ぶじでよかったね",
+      "light_wiki_candidate": "ぶじでよかったね",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-ev_5",
+      "selector_index": 21,
+      "title_ja": "ぼうけんだんのテーマ",
+      "status": "user_name_confirmed",
+      "evidence": "User-selected listening name; not an official title.",
+      "fire_wiki_candidate": "ぼうけんだんのテーマ",
+      "light_wiki_candidate": "ぼうけんだんのテーマ",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-sys_shop",
+      "selector_index": 22,
+      "title_ja": "カクレオンのおみせ",
+      "status": "static_candidate",
+      "evidence": "内部名shop、native flag +0x381がselector22を指定。ゲーム中の商店場面を想定。",
+      "fire_wiki_candidate": "カクレオンのおみせ",
+      "light_wiki_candidate": "カクレオンのおみせ",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-sys_steal",
+      "selector_index": 23,
+      "title_ja": "チョコのうばいあい",
+      "status": "static_candidate",
+      "evidence": "event04_1.fsb @89253、ケンタロス・村人集合からPlayBGM、ビーダル移動とヤドキング汗。通常盗難状態flag +0x349も候補。",
+      "fire_wiki_candidate": "チョコのうばいあい",
+      "light_wiki_candidate": "チョコのうばいあい",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-sys_monster",
+      "selector_index": 24,
+      "title_ja": "モンスターハウスだ！",
+      "status": "static_candidate",
+      "evidence": "内部名monster、native flag +0x34C / state2がselector24。",
+      "fire_wiki_candidate": "モンスターハウスだ！",
+      "light_wiki_candidate": "モンスターハウスだ！",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-sys_menu",
+      "selector_index": 25,
+      "title_ja": "トップメニュー",
+      "status": "user_listening_confirmed",
+      "evidence": "User-selected listening name; not an official title.",
+      "fire_wiki_candidate": "トップメニュー",
+      "light_wiki_candidate": "トップメニュー",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-sys_clear",
+      "selector_index": 26,
+      "title_ja": "いらいクリア！",
+      "status": "static_candidate",
+      "evidence": "event_request.fsb @22273、EVT.DgEntryEnd01 / EVT.REQUEST_DG_END02_00 / MAIN.ScenarioEntry。",
+      "fire_wiki_candidate": "いらいクリア！",
+      "light_wiki_candidate": "いらいクリア！",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_bossfloor",
+      "selector_index": 27,
+      "title_ja": "おくそこにひそむもの",
+      "status": "static_candidate",
+      "evidence": "boss_* EVT.BOSS_START_OUT、event02 AYASHI_NO_MORI_DG_END01、event04_1 SUTEKINA_UWASA_DG_END、event05 TAKARADANI_DG_END。v17 raw34/7で開始要求確認、戦闘画面未確認。専用戦闘dun_bossと区別。 | 旧v17「ボスバトル！」候補は専用戦闘キーと区別するため再考、未確定。",
+      "fire_wiki_candidate": "おくそこにひそむもの",
+      "light_wiki_candidate": "おくそこにひそむもの",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-sys_bazar",
+      "selector_index": 28,
+      "title_ja": "ショップオープン",
+      "status": "user_name_confirmed",
+      "evidence": "User-selected listening name; not an official title.",
+      "fire_wiki_candidate": "ショップオープン",
+      "light_wiki_candidate": "ショップオープン",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-dun_boss",
+      "selector_index": 29,
+      "title_ja": "ボスバトル！",
+      "status": "static_candidate",
+      "evidence": "native 80185578 requests 0x1D / +0x34D、state1専用戦闘。bossfloorとは区別。",
+      "fire_wiki_candidate": "ボスバトル！",
+      "light_wiki_candidate": "ボスバトル！",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    },
+    {
+      "catalog_id": "sequence-ev_fear",
+      "selector_index": 32,
+      "title_ja": "ひとりじめ",
+      "status": "static_candidate",
+      "evidence": "event04_1.fsb @79634、ケンタロス会話・SE_PW_SINE_SHOCK後PlayBGM、村人反応。ケンタロスとチョコの場面。",
+      "fire_wiki_candidate": "ひとりじめ",
+      "light_wiki_candidate": "ひとりじめ",
+      "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "selector": 15,
+    "key": "ev_op",
+    "title": "タイトル",
+    "category": "bgm",
+    "terminal": true,
+    "extended": false
+  },
+  {
+    "selector": 25,
+    "key": "sys_menu",
+    "title": "トップメニュー",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 2,
+    "key": "sys_map",
+    "title": "ポケモンビーチ",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 21,
+    "key": "ev_5",
+    "title": "ぼうけんだんのテーマ",
+    "category": "bgm",
+    "terminal": false,
+    "extended": true
+  },
+  {
+    "selector": 6,
+    "key": "dun_forest",
+    "title": "あやしのおか",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 27,
+    "key": "dun_bossfloor",
+    "title": "おくそこにひそむもの",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 20,
+    "key": "ev_4",
+    "title": "ぶじでよかったね",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 10,
+    "key": "dun_grassy_1",
+    "title": "たからやまへのみち（1-5F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 7,
+    "key": "dun_forest_1",
+    "title": "かいきないわば（1-8F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 26,
+    "key": "sys_clear",
+    "title": "いらいクリア！",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 19,
+    "key": "ev_3",
+    "title": "ヤドキングちょうろうたおれる",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 9,
+    "key": "dun_grassy",
+    "title": "ワクワクそうげん（1-5F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 4,
+    "key": "dun_mount_1",
+    "title": "かいきないわば（9-16F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 22,
+    "key": "sys_shop",
+    "title": "カクレオンのおみせ",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 28,
+    "key": "sys_bazar",
+    "title": "ショップオープン",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 13,
+    "key": "dun_sea_1",
+    "title": "ヒスイのみずうみ（B1-B6F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 12,
+    "key": "dun_sea",
+    "title": "チョコレートじま（1-6F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 14,
+    "key": "dun_sea_2",
+    "title": "ヒスイのみずうみ（B7-B12F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 24,
+    "key": "sys_monster",
+    "title": "モンスターハウスだ！",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 17,
+    "key": "ev_1",
+    "title": "ステキなたべもの",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 5,
+    "key": "dun_mount_2",
+    "title": "かいきないわば（17-24F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 3,
+    "key": "dun_mount",
+    "title": "くもがくれのいわば（B8-B15F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 18,
+    "key": "ev_2",
+    "title": "お…おいしい！",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 32,
+    "key": "ev_fear",
+    "title": "ひとりじめ",
+    "category": "bgm",
+    "terminal": false,
+    "extended": true
+  },
+  {
+    "selector": 23,
+    "key": "sys_steal",
+    "title": "チョコのうばいあい",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 8,
+    "key": "dun_forest_2",
+    "title": "ワクワクそうげん（6-11F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 11,
+    "key": "dun_grassy_2",
+    "title": "チョコレートじま（7-12F）",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 1,
+    "key": "ev_ed",
+    "title": "このクッキーは、あんたにやるよ",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  },
+  {
+    "selector": 16,
+    "key": "endroll",
+    "title": "エンディング",
+    "category": "bgm",
+    "terminal": true,
+    "extended": false
+  },
+  {
+    "selector": 29,
+    "key": "dun_boss",
+    "title": "ボスバトル！",
+    "category": "bgm",
+    "terminal": false,
+    "extended": false
+  }
+]

@@ -1,0 +1,599 @@
+{
+  "scope": "Manual scene labels and approximate frame/core clocks. Dispatch does not prove audible identity.",
+  "rows": [
+    {
+      "run": "run-1",
+      "frame": 36000,
+      "scene": "浜辺のヤドキングの会話",
+      "basis": "浜辺にヤドキングとチームの表示",
+      "nominal_frame_seconds": 600.0,
+      "capture_seconds_estimate": 605.162,
+      "active_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "0": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-2",
+      "frame": 37200,
+      "scene": "森のヤドキングの説明",
+      "basis": "不思議のダンジョンについて話す画面",
+      "nominal_frame_seconds": 620.0,
+      "capture_seconds_estimate": 625.557,
+      "active_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "0": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-3",
+      "frame": 38400,
+      "scene": "森のヤドキングの説明",
+      "basis": "話者名と森の会話画面",
+      "nominal_frame_seconds": 640.0,
+      "capture_seconds_estimate": 645.525,
+      "active_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "0": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-4",
+      "frame": 39600,
+      "scene": "ダンジョン1F チュートリアル",
+      "basis": "1F HUD と階段の操作説明。地名は画面上で未確認",
+      "nominal_frame_seconds": 660.0,
+      "capture_seconds_estimate": 665.792,
+      "active_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "0": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-5",
+      "frame": 40800,
+      "scene": "ダンジョン1F チュートリアル",
+      "basis": "1F HUD と攻撃の操作説明。地名は画面上で未確認",
+      "nominal_frame_seconds": 680.0,
+      "capture_seconds_estimate": 685.802,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-6",
+      "frame": 42000,
+      "scene": "ダンジョン1F 探索",
+      "basis": "1F HUD と探索画面。地名は画面上で未確認",
+      "nominal_frame_seconds": 700.0,
+      "capture_seconds_estimate": 705.92,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-7",
+      "frame": 43200,
+      "scene": "ダンジョン1F 戦闘",
+      "basis": "1F HUD とハネッコの技ログ。地名は画面上で未確認",
+      "nominal_frame_seconds": 720.0,
+      "capture_seconds_estimate": 725.909,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-8",
+      "frame": 44400,
+      "scene": "ダンジョン1F 探索",
+      "basis": "1F HUD と探索画面。地名は画面上で未確認",
+      "nominal_frame_seconds": 740.0,
+      "capture_seconds_estimate": 745.898,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-9",
+      "frame": 45600,
+      "scene": "ダンジョン1F 戦闘",
+      "basis": "1F HUD とソーナノの技ログ。地名は画面上で未確認",
+      "nominal_frame_seconds": 760.0,
+      "capture_seconds_estimate": 765.866,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-10",
+      "frame": 46800,
+      "scene": "ダンジョン1F 戦闘",
+      "basis": "1F HUD と敵を倒したログ。地名は画面上で未確認",
+      "nominal_frame_seconds": 780.0,
+      "capture_seconds_estimate": 785.92,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-11",
+      "frame": 48000,
+      "scene": "ダンジョン1F 探索",
+      "basis": "1F HUD と探索画面。地名は画面上で未確認",
+      "nominal_frame_seconds": 800.0,
+      "capture_seconds_estimate": 805.93,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893413635117,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.46502538134433,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    }
+  ]
+}

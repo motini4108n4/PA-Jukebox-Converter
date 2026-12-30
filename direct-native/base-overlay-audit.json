@@ -1,0 +1,20 @@
+{
+  "base_archive_files": 23650,
+  "same": 23642,
+  "modified_relative": [
+    "Source/Core/AudioCommon/AdventureCapture.h",
+    "Source/Core/AudioCommon/AdventureCaptureStream.cpp",
+    "Source/Core/Core/IOS/FS/HostBackend/FS.cpp",
+    "Source/Core/Core/IOS/FS/HostBackend/FS.h",
+    "Source/Core/Core/IOS/FS/HostBackend/File.cpp",
+    "Source/Core/Core/PowerPC/PowerPC.cpp",
+    "Source/Core/DolphinNoGUI/MainNoGUI.cpp",
+    "Source/Core/UICommon/CommandLineParse.cpp"
+  ],
+  "missing_relative": [],
+  "extra_relative": [
+    "Source/Core/Common/AdventureReadOnlyContent.h",
+    "Source/Core/Common/AdventureSceneTrace.h",
+    "Source/Core/Common/AdventureV17.h"
+  ]
+}

@@ -1,0 +1,1193 @@
+{
+  "scope": "Text slots, edition groups and alternating floor records are structural hypotheses. Wiki references are provisional. No game song ID or audible identity is inferred.",
+  "entries": [
+    {
+      "slot": 0,
+      "label": "てすとだんじょん",
+      "edition_candidate": "test",
+      "placeholder": false,
+      "paired_floor_count": 3,
+      "references": []
+    },
+    {
+      "slot": 1,
+      "label": "あやしのもり",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 7,
+      "references": [
+        {
+          "key": "wiki-row-04",
+          "title": "あやしのもり / あやしのおか / たからじまへのみち（B13-B20F）",
+          "range": "",
+          "start": null,
+          "end": null,
+          "links": [
+            {
+              "catalog_id": "sequence-dun_forest",
+              "basis": "visual_dispatch_candidate",
+              "evidence": "嵐版のあやしのおか表示と dun_forest の開始・停止近接。Wiki の場所名を照合。音声の一致、炎・光の同一性は未確認。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "label": "うきうきそうげん",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 11,
+      "references": [
+        {
+          "key": "wiki-row-07",
+          "title": "ウキウキそうげん（1-5F） / たからやまへのみち（1-5F） / こおりのおか",
+          "range": "1-5F",
+          "start": 1,
+          "end": 5,
+          "links": []
+        },
+        {
+          "key": "wiki-row-08",
+          "title": "ウキウキそうげん（6-11F） / キラキラそうげん（6-11F）",
+          "range": "6-11F",
+          "start": 6,
+          "end": 11,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "label": "ゆうやけのいわば",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": [
+        {
+          "key": "wiki-row-11",
+          "title": "ゆうやけのいわば（B1-B7F） / ワクワクそうげん（1-5F） / たからじまへのみち（B1-B5F）",
+          "range": "B1-B7F",
+          "start": 1,
+          "end": 7,
+          "links": []
+        },
+        {
+          "key": "wiki-row-12",
+          "title": "ゆうやけのいわば（B8-B15F） / チョコレートづか（7-12F）",
+          "range": "B8-B15F",
+          "start": 8,
+          "end": 15,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "label": "ちょこれーとやま",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 20,
+      "references": [
+        {
+          "key": "wiki-row-08",
+          "title": "ウキウキそうげん（6-11F） / キラキラそうげん（6-11F）",
+          "range": "1-6F",
+          "start": 1,
+          "end": 6,
+          "links": []
+        },
+        {
+          "key": "wiki-row-20",
+          "title": "チョコレートやま（7-12F） / こもれびのいわば（B8-B15F）",
+          "range": "7-12F",
+          "start": 7,
+          "end": 12,
+          "links": []
+        },
+        {
+          "key": "wiki-row-21",
+          "title": "チョコレートやま（13-19F） / くもがくれのいわば（B8-B15F） / チョコレートづか（13-19F）",
+          "range": "13-19F",
+          "start": 13,
+          "end": 19,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "label": "たからだにへのみち",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 25,
+      "references": [
+        {
+          "key": "wiki-row-15",
+          "title": "ぬまのたに / ヒスイのみずうみ（B1-B6F） / キララのみずうみ（B7-B12F）",
+          "range": "B1-B5F",
+          "start": 1,
+          "end": 5,
+          "links": []
+        },
+        {
+          "key": "wiki-row-21",
+          "title": "チョコレートやま（13-19F） / くもがくれのいわば（B8-B15F） / チョコレートづか（13-19F）",
+          "range": "B21-B24F",
+          "start": 21,
+          "end": 24,
+          "links": []
+        },
+        {
+          "key": "wiki-row-25",
+          "title": "たからだにへのみち（B6-B12F） / ワクワクそうげん（6-11F） / あやしのたに",
+          "range": "B6-B12F",
+          "start": 6,
+          "end": 12,
+          "links": []
+        },
+        {
+          "key": "wiki-row-26",
+          "title": "たからだにへのみち（B13-B20F） / チョコレートじま（7-12F） / キラキラそうげん（1-5F）",
+          "range": "B13-B20F",
+          "start": 13,
+          "end": 20,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "label": "ほのおのさんがく",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 7,
+      "label": "るびーのみずうみ",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 12,
+      "references": [
+        {
+          "key": "wiki-row-16",
+          "title": "ルビーのみずうみ（B1-B6F） / チョコレートじま（1-6F） / キララのみずうみ（B1-B6F）",
+          "range": "B1-B6F",
+          "start": 1,
+          "end": 6,
+          "links": []
+        },
+        {
+          "key": "wiki-row-17",
+          "title": "ルビーのみずうみ（B7-B12F） / ヒスイのみずうみ（B7-B12F） / たからじまへのみち（B6F-B12F）",
+          "range": "B7-B12F",
+          "start": 7,
+          "end": 12,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "label": "さざなみのうみ",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 18,
+      "references": []
+    },
+    {
+      "slot": 9,
+      "label": "しんぴのへいげん",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 20,
+      "references": []
+    },
+    {
+      "slot": 10,
+      "label": "かいきなやま",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 24,
+      "references": []
+    },
+    {
+      "slot": 11,
+      "label": "ひみつしょとう",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 12,
+      "label": "あんのーんびれっじ",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 13,
+      "label": "[M:D0]ほのおのだんじょん013",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 5,
+      "references": []
+    },
+    {
+      "slot": 14,
+      "label": "ぬまのたに",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 6,
+      "references": [
+        {
+          "key": "wiki-row-15",
+          "title": "ぬまのたに / ヒスイのみずうみ（B1-B6F） / キララのみずうみ（B7-B12F）",
+          "range": "",
+          "start": null,
+          "end": null,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 15,
+      "label": "[M:D0]ほのおのだんじょん015",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 7,
+      "references": []
+    },
+    {
+      "slot": 16,
+      "label": "[M:D0]ほのおのだんじょん016",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 17,
+      "label": "[M:D0]ほのおのだんじょん017",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 18,
+      "label": "[M:D0]ほのおのだんじょん018",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 9,
+      "references": []
+    },
+    {
+      "slot": 19,
+      "label": "[M:D0]ほのおのだんじょん019",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 20,
+      "label": "ひみつのとっくんじょう",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 21,
+      "label": "[M:D0]ほのおのだんじょん021",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 22,
+      "label": "[M:D0]ほのおのだんじょん022",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 23,
+      "label": "[M:D0]ほのおのだんじょん023",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 3,
+      "references": []
+    },
+    {
+      "slot": 24,
+      "label": "[M:D0]ほのおのだんじょん024",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 11,
+      "references": []
+    },
+    {
+      "slot": 25,
+      "label": "[M:D0]ほのおのだんじょん025",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 13,
+      "references": []
+    },
+    {
+      "slot": 26,
+      "label": "[M:D0]ほのおのだんじょん026",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 5,
+      "references": []
+    },
+    {
+      "slot": 27,
+      "label": "[M:D0]ほのおのだんじょん027",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 8,
+      "references": []
+    },
+    {
+      "slot": 28,
+      "label": "[M:D0]ほのおのだんじょん028",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 29,
+      "label": "[M:D0]ほのおのだんじょん029",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 8,
+      "references": []
+    },
+    {
+      "slot": 30,
+      "label": "でんせつのかざんとう",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 50,
+      "references": []
+    },
+    {
+      "slot": 31,
+      "label": "[M:D0]ほのおのだんじょん031",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 99,
+      "references": []
+    },
+    {
+      "slot": 32,
+      "label": "さいごのれいほう",
+      "edition_candidate": "炎",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 33,
+      "label": "[M:D0]ほのおのだんじょん033",
+      "edition_candidate": "炎",
+      "placeholder": true,
+      "paired_floor_count": 1,
+      "references": []
+    },
+    {
+      "slot": 34,
+      "label": "あやしのおか",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 7,
+      "references": [
+        {
+          "key": "wiki-row-04",
+          "title": "あやしのもり / あやしのおか / たからじまへのみち（B13-B20F）",
+          "range": "",
+          "start": null,
+          "end": null,
+          "links": [
+            {
+              "catalog_id": "sequence-dun_forest",
+              "basis": "visual_dispatch_candidate",
+              "evidence": "嵐版のあやしのおか表示と dun_forest の開始・停止近接。Wiki の場所名を照合。音声の一致、炎・光の同一性は未確認。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot": 35,
+      "label": "わくわくそうげん",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 11,
+      "references": [
+        {
+          "key": "wiki-row-11",
+          "title": "ゆうやけのいわば（B1-B7F） / ワクワクそうげん（1-5F） / たからじまへのみち（B1-B5F）",
+          "range": "1-5F",
+          "start": 1,
+          "end": 5,
+          "links": []
+        },
+        {
+          "key": "wiki-row-25",
+          "title": "たからだにへのみち（B6-B12F） / ワクワクそうげん（6-11F） / あやしのたに",
+          "range": "6-11F",
+          "start": 6,
+          "end": 11,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 36,
+      "label": "くもがくれのいわば",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": [
+        {
+          "key": "wiki-row-04",
+          "title": "あやしのもり / あやしのおか / たからじまへのみち（B13-B20F）",
+          "range": "B1-B7F",
+          "start": 1,
+          "end": 7,
+          "links": [
+            {
+              "catalog_id": "sequence-dun_forest",
+              "basis": "visual_dispatch_candidate",
+              "evidence": "嵐版のあやしのおか表示と dun_forest の開始・停止近接。Wiki の場所名を照合。音声の一致、炎・光の同一性は未確認。"
+            }
+          ]
+        },
+        {
+          "key": "wiki-row-21",
+          "title": "チョコレートやま（13-19F） / くもがくれのいわば（B8-B15F） / チョコレートづか（13-19F）",
+          "range": "B8-B15F",
+          "start": 8,
+          "end": 15,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 37,
+      "label": "ちょこれーとじま",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 20,
+      "references": [
+        {
+          "key": "wiki-row-16",
+          "title": "ルビーのみずうみ（B1-B6F） / チョコレートじま（1-6F） / キララのみずうみ（B1-B6F）",
+          "range": "1-6F",
+          "start": 1,
+          "end": 6,
+          "links": []
+        },
+        {
+          "key": "wiki-row-21",
+          "title": "チョコレートやま（13-19F） / くもがくれのいわば（B8-B15F） / チョコレートづか（13-19F）",
+          "range": "13-19F",
+          "start": 13,
+          "end": 19,
+          "links": []
+        },
+        {
+          "key": "wiki-row-26",
+          "title": "たからだにへのみち（B13-B20F） / チョコレートじま（7-12F） / キラキラそうげん（1-5F）",
+          "range": "7-12F",
+          "start": 7,
+          "end": 12,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 38,
+      "label": "たからやまへのみち",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 25,
+      "references": [
+        {
+          "key": "wiki-row-07",
+          "title": "ウキウキそうげん（1-5F） / たからやまへのみち（1-5F） / こおりのおか",
+          "range": "1-5F",
+          "start": 1,
+          "end": 5,
+          "links": []
+        },
+        {
+          "key": "wiki-row-16",
+          "title": "ルビーのみずうみ（B1-B6F） / チョコレートじま（1-6F） / キララのみずうみ（B1-B6F）",
+          "range": "6-12F",
+          "start": 6,
+          "end": 12,
+          "links": []
+        },
+        {
+          "key": "wiki-row-17",
+          "title": "ルビーのみずうみ（B7-B12F） / ヒスイのみずうみ（B7-B12F） / たからじまへのみち（B6F-B12F）",
+          "range": "21-24F",
+          "start": 21,
+          "end": 24,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 39,
+      "label": "あらしのしま",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 40,
+      "label": "ひすいのみずうみ",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 12,
+      "references": [
+        {
+          "key": "wiki-row-15",
+          "title": "ぬまのたに / ヒスイのみずうみ（B1-B6F） / キララのみずうみ（B7-B12F）",
+          "range": "B1-B6F",
+          "start": 1,
+          "end": 6,
+          "links": []
+        },
+        {
+          "key": "wiki-row-17",
+          "title": "ルビーのみずうみ（B7-B12F） / ヒスイのみずうみ（B7-B12F） / たからじまへのみち（B6F-B12F）",
+          "range": "B7-B12F",
+          "start": 7,
+          "end": 12,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 41,
+      "label": "あらなみのうみ",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 18,
+      "references": []
+    },
+    {
+      "slot": 42,
+      "label": "しんぴのしつげん",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 20,
+      "references": []
+    },
+    {
+      "slot": 43,
+      "label": "かいきないわば",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 24,
+      "references": []
+    },
+    {
+      "slot": 44,
+      "label": "ひみつこうげん",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 45,
+      "label": "あんのーんりぞーと",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 46,
+      "label": "[M:D0]あらしのだんじょん013",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 47,
+      "label": "おがわのもり",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 6,
+      "references": []
+    },
+    {
+      "slot": 48,
+      "label": "[M:D0]あらしのだんじょん015",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 7,
+      "references": []
+    },
+    {
+      "slot": 49,
+      "label": "[M:D0]あらしのだんじょん016",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 50,
+      "label": "[M:D0]あらしのだんじょん017",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 51,
+      "label": "[M:D0]あらしのだんじょん018",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 9,
+      "references": []
+    },
+    {
+      "slot": 52,
+      "label": "[M:D0]あらしのだんじょん019",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 53,
+      "label": "ひみつのとっくんじょう",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 54,
+      "label": "[M:D0]あらしのだんじょん021",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 55,
+      "label": "[M:D0]あらしのだんじょん022",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 56,
+      "label": "[M:D0]あらしのだんじょん023",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 3,
+      "references": []
+    },
+    {
+      "slot": 57,
+      "label": "[M:D0]あらしのだんじょん024",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 11,
+      "references": []
+    },
+    {
+      "slot": 58,
+      "label": "[M:D0]あらしのだんじょん025",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 13,
+      "references": []
+    },
+    {
+      "slot": 59,
+      "label": "[M:D0]あらしのだんじょん026",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 5,
+      "references": []
+    },
+    {
+      "slot": 60,
+      "label": "[M:D0]あらしのだんじょん027",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 8,
+      "references": []
+    },
+    {
+      "slot": 61,
+      "label": "[M:D0]あらしのだんじょん028",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 62,
+      "label": "[M:D0]あらしのだんじょん029",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 8,
+      "references": []
+    },
+    {
+      "slot": 63,
+      "label": "でんせつのしっちたい",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 50,
+      "references": []
+    },
+    {
+      "slot": 64,
+      "label": "[M:D0]あらしのだんじょん031",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 99,
+      "references": []
+    },
+    {
+      "slot": 65,
+      "label": "さいごのことう",
+      "edition_candidate": "嵐",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 66,
+      "label": "[M:D0]あらしのだんじょん033",
+      "edition_candidate": "嵐",
+      "placeholder": true,
+      "paired_floor_count": 1,
+      "references": []
+    },
+    {
+      "slot": 67,
+      "label": "あやしのたに",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 7,
+      "references": [
+        {
+          "key": "wiki-row-25",
+          "title": "たからだにへのみち（B6-B12F） / ワクワクそうげん（6-11F） / あやしのたに",
+          "range": "",
+          "start": null,
+          "end": null,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 68,
+      "label": "きらきらそうげん",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 11,
+      "references": [
+        {
+          "key": "wiki-row-08",
+          "title": "ウキウキそうげん（6-11F） / キラキラそうげん（6-11F）",
+          "range": "6-11F",
+          "start": 6,
+          "end": 11,
+          "links": []
+        },
+        {
+          "key": "wiki-row-26",
+          "title": "たからだにへのみち（B13-B20F） / チョコレートじま（7-12F） / キラキラそうげん（1-5F）",
+          "range": "1-5F",
+          "start": 1,
+          "end": 5,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 69,
+      "label": "こもれびのいわば",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": [
+        {
+          "key": "wiki-row-08",
+          "title": "ウキウキそうげん（6-11F） / キラキラそうげん（6-11F）",
+          "range": "B1-B7F",
+          "start": 1,
+          "end": 7,
+          "links": []
+        },
+        {
+          "key": "wiki-row-20",
+          "title": "チョコレートやま（7-12F） / こもれびのいわば（B8-B15F）",
+          "range": "B8-B15F",
+          "start": 8,
+          "end": 15,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 70,
+      "label": "ちょこれーとづか",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 20,
+      "references": [
+        {
+          "key": "wiki-row-12",
+          "title": "ゆうやけのいわば（B8-B15F） / チョコレートづか（7-12F）",
+          "range": "7-12F",
+          "start": 7,
+          "end": 12,
+          "links": []
+        },
+        {
+          "key": "wiki-row-15",
+          "title": "ぬまのたに / ヒスイのみずうみ（B1-B6F） / キララのみずうみ（B7-B12F）",
+          "range": "1-6F",
+          "start": 1,
+          "end": 6,
+          "links": []
+        },
+        {
+          "key": "wiki-row-21",
+          "title": "チョコレートやま（13-19F） / くもがくれのいわば（B8-B15F） / チョコレートづか（13-19F）",
+          "range": "13-19F",
+          "start": 13,
+          "end": 19,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 71,
+      "label": "たからじまへのみち",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 25,
+      "references": [
+        {
+          "key": "wiki-row-04",
+          "title": "あやしのもり / あやしのおか / たからじまへのみち（B13-B20F）",
+          "range": "B13-B20F",
+          "start": 13,
+          "end": 20,
+          "links": [
+            {
+              "catalog_id": "sequence-dun_forest",
+              "basis": "visual_dispatch_candidate",
+              "evidence": "嵐版のあやしのおか表示と dun_forest の開始・停止近接。Wiki の場所名を照合。音声の一致、炎・光の同一性は未確認。"
+            }
+          ]
+        },
+        {
+          "key": "wiki-row-11",
+          "title": "ゆうやけのいわば（B1-B7F） / ワクワクそうげん（1-5F） / たからじまへのみち（B1-B5F）",
+          "range": "B1-B5F",
+          "start": 1,
+          "end": 5,
+          "links": []
+        },
+        {
+          "key": "wiki-row-17",
+          "title": "ルビーのみずうみ（B7-B12F） / ヒスイのみずうみ（B7-B12F） / たからじまへのみち（B6F-B12F）",
+          "range": "B6F-B12F",
+          "start": 6,
+          "end": 12,
+          "links": []
+        },
+        {
+          "key": "wiki-row-21",
+          "title": "チョコレートやま（13-19F） / くもがくれのいわば（B8-B15F） / チョコレートづか（13-19F）",
+          "range": "B21-24F",
+          "start": 21,
+          "end": 24,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 72,
+      "label": "ひかりのいただき",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 73,
+      "label": "きららのみずうみ",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 12,
+      "references": [
+        {
+          "key": "wiki-row-15",
+          "title": "ぬまのたに / ヒスイのみずうみ（B1-B6F） / キララのみずうみ（B7-B12F）",
+          "range": "B7-B12F",
+          "start": 7,
+          "end": 12,
+          "links": []
+        },
+        {
+          "key": "wiki-row-16",
+          "title": "ルビーのみずうみ（B1-B6F） / チョコレートじま（1-6F） / キララのみずうみ（B1-B6F）",
+          "range": "B1-B6F",
+          "start": 1,
+          "end": 6,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 74,
+      "label": "かぜなみのうみ",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 75,
+      "label": "しんぴのそうげん",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 20,
+      "references": []
+    },
+    {
+      "slot": 76,
+      "label": "かいきなもり",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 24,
+      "references": []
+    },
+    {
+      "slot": 77,
+      "label": "ひみつがんざん",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 78,
+      "label": "あんのーんがーでん",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 79,
+      "label": "[M:D0]ひかりのだんじょん013",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 5,
+      "references": []
+    },
+    {
+      "slot": 80,
+      "label": "こおりのおか",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 6,
+      "references": [
+        {
+          "key": "wiki-row-07",
+          "title": "ウキウキそうげん（1-5F） / たからやまへのみち（1-5F） / こおりのおか",
+          "range": "",
+          "start": null,
+          "end": null,
+          "links": []
+        }
+      ]
+    },
+    {
+      "slot": 81,
+      "label": "[M:D0]ひかりのだんじょん015",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 7,
+      "references": []
+    },
+    {
+      "slot": 82,
+      "label": "[M:D0]ひかりのだんじょん016",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 83,
+      "label": "[M:D0]ひかりのだんじょん017",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 84,
+      "label": "[M:D0]ひかりのだんじょん018",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 9,
+      "references": []
+    },
+    {
+      "slot": 85,
+      "label": "[M:D0]ひかりのだんじょん019",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 86,
+      "label": "ひみつのとっくんじょう",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 87,
+      "label": "[M:D0]ひかりのだんじょん021",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 88,
+      "label": "[M:D0]ひかりのだんじょん022",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 10,
+      "references": []
+    },
+    {
+      "slot": 89,
+      "label": "[M:D0]ひかりのだんじょん023",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 3,
+      "references": []
+    },
+    {
+      "slot": 90,
+      "label": "[M:D0]ひかりのだんじょん024",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 11,
+      "references": []
+    },
+    {
+      "slot": 91,
+      "label": "[M:D0]ひかりのだんじょん025",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 13,
+      "references": []
+    },
+    {
+      "slot": 92,
+      "label": "[M:D0]ひかりのだんじょん026",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 5,
+      "references": []
+    },
+    {
+      "slot": 93,
+      "label": "[M:D0]ひかりのだんじょん027",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 8,
+      "references": []
+    },
+    {
+      "slot": 94,
+      "label": "[M:D0]ひかりのだんじょん028",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 15,
+      "references": []
+    },
+    {
+      "slot": 95,
+      "label": "[M:D0]ひかりのだんじょん029",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 8,
+      "references": []
+    },
+    {
+      "slot": 96,
+      "label": "でんせつのさんがく",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 50,
+      "references": []
+    },
+    {
+      "slot": 97,
+      "label": "[M:D0]ひかりのだんじょん031",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 99,
+      "references": []
+    },
+    {
+      "slot": 98,
+      "label": "さいごのどうくつ",
+      "edition_candidate": "光",
+      "placeholder": false,
+      "paired_floor_count": 30,
+      "references": []
+    },
+    {
+      "slot": 99,
+      "label": "[M:D0]ひかりのだんじょん033",
+      "edition_candidate": "光",
+      "placeholder": true,
+      "paired_floor_count": 1,
+      "references": []
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "edition": "WPFJ",
+  "entries": [
+    {
+      "order_candidate": 1,
+      "selector_candidate": 15,
+      "sequence_key": "ev_op",
+      "kana": "タイトル",
+      "kanji": "タイトル",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 2,
+      "selector_candidate": 25,
+      "sequence_key": "sys_menu",
+      "kana": "トップメニュー",
+      "kanji": "トップメニュー",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 3,
+      "selector_candidate": 2,
+      "sequence_key": "sys_map",
+      "kana": "ポケモンビレッジ",
+      "kanji": "ポケモンビレッジ",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 4,
+      "selector_candidate": 21,
+      "sequence_key": "ev_5",
+      "kana": "ぼうけんだんのテーマ",
+      "kanji": "冒険団のテーマ",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 5,
+      "selector_candidate": 6,
+      "sequence_key": "dun_forest",
+      "kana": "あやしのもり",
+      "kanji": "あやしの森",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 6,
+      "selector_candidate": 27,
+      "sequence_key": "dun_bossfloor",
+      "kana": "おくそこにひそむもの",
+      "kanji": "奥底に潜むもの",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 7,
+      "selector_candidate": 20,
+      "sequence_key": "ev_4",
+      "kana": "ぶじでよかったね",
+      "kanji": "無事でよかったね",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 8,
+      "selector_candidate": 10,
+      "sequence_key": "dun_grassy_1",
+      "kana": "ウキウキそうげん（1-6F）",
+      "kanji": "ウキウキ草原（1-6F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 9,
+      "selector_candidate": 7,
+      "sequence_key": "dun_forest_1",
+      "kana": "ウキウキそうげん（7-11F）",
+      "kanji": "ウキウキ草原（7-11F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 10,
+      "selector_candidate": 26,
+      "sequence_key": "sys_clear",
+      "kana": "いらいクリア！",
+      "kanji": "依頼クリア！",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 11,
+      "selector_candidate": 19,
+      "sequence_key": "ev_3",
+      "kana": "ヤドキングちょうろうたおれる",
+      "kanji": "ヤドキング長老倒れる",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 12,
+      "selector_candidate": 9,
+      "sequence_key": "dun_grassy",
+      "kana": "ゆうやけのいわば（B1-B7F）",
+      "kanji": "夕焼けの岩場（B1-B7F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 13,
+      "selector_candidate": 4,
+      "sequence_key": "dun_mount_1",
+      "kana": "ゆうやけのいわば（B8-B15F）",
+      "kanji": "夕焼けの岩場（B8-B15F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 14,
+      "selector_candidate": 22,
+      "sequence_key": "sys_shop",
+      "kana": "カクレオンのおみせ",
+      "kanji": "カクレオンのお店",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 15,
+      "selector_candidate": 28,
+      "sequence_key": "sys_bazar",
+      "kana": "ショップオープン",
+      "kanji": "ショップオープン",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 16,
+      "selector_candidate": 13,
+      "sequence_key": "dun_sea_1",
+      "kana": "ぬまのたに",
+      "kanji": "沼の谷",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 17,
+      "selector_candidate": 12,
+      "sequence_key": "dun_sea",
+      "kana": "ルビーのみずうみ（B1-B6F）",
+      "kanji": "ルビーの湖（B1-B6F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 18,
+      "selector_candidate": 14,
+      "sequence_key": "dun_sea_2",
+      "kana": "ルビーのみずうみ（B7-B12F）",
+      "kanji": "ルビーの湖（B7-B12F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 19,
+      "selector_candidate": 24,
+      "sequence_key": "sys_monster",
+      "kana": "モンスターハウスだ！",
+      "kanji": "モンスターハウスだ！",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 20,
+      "selector_candidate": 17,
+      "sequence_key": "ev_1",
+      "kana": "ステキなたべもの",
+      "kanji": "素敵な食べ物",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 21,
+      "selector_candidate": 5,
+      "sequence_key": "dun_mount_2",
+      "kana": "チョコレートやま（7-12F）",
+      "kanji": "チョコレート山（7-12F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 22,
+      "selector_candidate": 3,
+      "sequence_key": "dun_mount",
+      "kana": "チョコレートやま（13-19F）",
+      "kanji": "チョコレート山（13-19F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 23,
+      "selector_candidate": 18,
+      "sequence_key": "ev_2",
+      "kana": "お…おいしい！",
+      "kanji": "お…美味しい！",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 24,
+      "selector_candidate": 32,
+      "sequence_key": "ev_fear",
+      "kana": "ひとりじめ",
+      "kanji": "独り占め",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 25,
+      "selector_candidate": 23,
+      "sequence_key": "sys_steal",
+      "kana": "チョコのうばいあい",
+      "kanji": "チョコの奪い合い",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 26,
+      "selector_candidate": 8,
+      "sequence_key": "dun_forest_2",
+      "kana": "たからだにへのみち（B6-B12F）",
+      "kanji": "宝谷への道（B6-B12F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 27,
+      "selector_candidate": 11,
+      "sequence_key": "dun_grassy_2",
+      "kana": "たからだにへのみち（B13-B20F）",
+      "kanji": "宝谷への道（B13-B20F）",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 28,
+      "selector_candidate": 1,
+      "sequence_key": "ev_ed",
+      "kana": "このクッキーは、あんたにやるよ",
+      "kanji": "このクッキーは、あんたにやるよ",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 29,
+      "selector_candidate": 16,
+      "sequence_key": "endroll",
+      "kana": "エンディング",
+      "kanji": "エンディング",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    },
+    {
+      "order_candidate": 30,
+      "selector_candidate": 29,
+      "sequence_key": "dun_boss",
+      "kana": "ボスバトル！",
+      "kanji": "ボスバトル！",
+      "title_status": "table_title",
+      "evidence": "Title table"
+    }
+  ]
+}

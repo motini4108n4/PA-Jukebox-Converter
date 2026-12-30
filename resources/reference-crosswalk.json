@@ -1,0 +1,686 @@
+{
+  "notice": "Wiki table row grouping and colors verified; audio identity unverified.",
+  "records": [
+    {
+      "key": "wiki-row-00",
+      "title": "タイトル",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "タイトル画面",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-01",
+      "title": "トップメニュー",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "ロード・名前入力",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": [
+        {
+          "catalog_id": "sequence-sys_menu",
+          "basis": "user_listening_and_scene",
+          "evidence": "User listening and local scene evidence."
+        }
+      ]
+    },
+    {
+      "key": "wiki-row-02",
+      "title": "ポケモンビレッジ / ポケモンビーチ / ポケモンガーデン",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "ポケモンビレッジ",
+          "floors": "",
+          "context": "炎"
+        },
+        {
+          "place": "ポケモンビーチ",
+          "floors": "",
+          "context": "嵐"
+        },
+        {
+          "place": "ポケモンガーデン",
+          "floors": "",
+          "context": "光"
+        }
+      ],
+      "links": [
+        {
+          "catalog_id": "sequence-sys_map",
+          "basis": "user_listening_and_scene",
+          "evidence": "User listening and local scene evidence."
+        }
+      ]
+    },
+    {
+      "key": "wiki-row-03",
+      "title": "ぼうけんだんのテーマ",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "メンバー選抜",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-04",
+      "title": "あやしのもり / あやしのおか / たからじまへのみち（B13-B20F）",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "あやしのもり",
+          "floors": "",
+          "context": "炎"
+        },
+        {
+          "place": "あやしのおか",
+          "floors": "",
+          "context": "嵐"
+        },
+        {
+          "place": "たからじまへのみち",
+          "floors": "B13-B20F",
+          "context": "光"
+        },
+        {
+          "place": "くもがくれのいわば",
+          "floors": "B1-B7F",
+          "context": "嵐 · 追加使用"
+        }
+      ],
+      "links": [
+        {
+          "catalog_id": "sequence-dun_forest",
+          "basis": "visual_dispatch_candidate",
+          "evidence": "嵐版のあやしのおか表示と dun_forest の開始・停止近接。Wiki の場所名を照合。音声の一致、炎・光の同一性は未確認。"
+        }
+      ]
+    },
+    {
+      "key": "wiki-row-05",
+      "title": "おくそこにひそむもの",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "ツボツボ発見",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-06",
+      "title": "ぶじでよかったね",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "ツボツボ救出",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-07",
+      "title": "ウキウキそうげん（1-5F） / たからやまへのみち（1-5F） / こおりのおか",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "ウキウキそうげん",
+          "floors": "1-5F",
+          "context": "炎"
+        },
+        {
+          "place": "たからやまへのみち",
+          "floors": "1-5F",
+          "context": "嵐"
+        },
+        {
+          "place": "こおりのおか",
+          "floors": "",
+          "context": "光"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-08",
+      "title": "ウキウキそうげん（6-11F） / キラキラそうげん（6-11F）",
+      "source": "wiki",
+      "edition": "光 / 炎",
+      "uses": [
+        {
+          "place": "ウキウキそうげん",
+          "floors": "6-11F",
+          "context": "炎"
+        },
+        {
+          "place": "キラキラそうげん",
+          "floors": "6-11F",
+          "context": "光"
+        },
+        {
+          "place": "チョコレートやま",
+          "floors": "1-6F",
+          "context": "炎 · 追加使用"
+        },
+        {
+          "place": "こもれびのいわば",
+          "floors": "B1-B7F",
+          "context": "光 · 追加使用"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-09",
+      "title": "いらいクリア！",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "ダンジョンクリア",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": [
+        {
+          "catalog_id": "sequence-sys_clear",
+          "basis": "name_hint_only",
+          "evidence": "Name comparison only; no verified audio identity."
+        }
+      ]
+    },
+    {
+      "key": "wiki-row-10",
+      "title": "ヤドキングたおれる",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "バッドエンド候補",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-11",
+      "title": "ゆうやけのいわば（B1-B7F） / ワクワクそうげん（1-5F） / たからじまへのみち（B1-B5F）",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "ゆうやけのいわば",
+          "floors": "B1-B7F",
+          "context": "炎"
+        },
+        {
+          "place": "ワクワクそうげん",
+          "floors": "1-5F",
+          "context": "嵐"
+        },
+        {
+          "place": "たからじまへのみち",
+          "floors": "B1-B5F",
+          "context": "光"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-12",
+      "title": "ゆうやけのいわば（B8-B15F） / チョコレートづか（7-12F）",
+      "source": "wiki",
+      "edition": "光 / 炎",
+      "uses": [
+        {
+          "place": "ゆうやけのいわば",
+          "floors": "B8-B15F",
+          "context": "炎"
+        },
+        {
+          "place": "チョコレートづか",
+          "floors": "7-12F",
+          "context": "光"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-13",
+      "title": "カクレオンのおみせ",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "カクレオン店舗",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-14",
+      "title": "ショップオープン",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "ヤドキング店舗開店",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-15",
+      "title": "ぬまのたに / ヒスイのみずうみ（B1-B6F） / キララのみずうみ（B7-B12F）",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "ぬまのたに",
+          "floors": "",
+          "context": "炎"
+        },
+        {
+          "place": "ヒスイのみずうみ",
+          "floors": "B1-B6F",
+          "context": "嵐"
+        },
+        {
+          "place": "キララのみずうみ",
+          "floors": "B7-B12F",
+          "context": "光"
+        },
+        {
+          "place": "たからだにへのみち",
+          "floors": "B1-B5F",
+          "context": "炎 · 追加使用"
+        },
+        {
+          "place": "チョコレートづか",
+          "floors": "1-6F",
+          "context": "光 · 追加使用"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-16",
+      "title": "ルビーのみずうみ（B1-B6F） / チョコレートじま（1-6F） / キララのみずうみ（B1-B6F）",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "ルビーのみずうみ",
+          "floors": "B1-B6F",
+          "context": "炎"
+        },
+        {
+          "place": "チョコレートじま",
+          "floors": "1-6F",
+          "context": "嵐"
+        },
+        {
+          "place": "キララのみずうみ",
+          "floors": "B1-B6F",
+          "context": "光"
+        },
+        {
+          "place": "たからやまへのみち",
+          "floors": "6-12F",
+          "context": "嵐 · 追加使用"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-17",
+      "title": "ルビーのみずうみ（B7-B12F） / ヒスイのみずうみ（B7-B12F） / たからじまへのみち（B6F-B12F）",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "ルビーのみずうみ",
+          "floors": "B7-B12F",
+          "context": "炎"
+        },
+        {
+          "place": "ヒスイのみずうみ",
+          "floors": "B7-B12F",
+          "context": "嵐"
+        },
+        {
+          "place": "たからじまへのみち",
+          "floors": "B6F-B12F",
+          "context": "光"
+        },
+        {
+          "place": "たからやまへのみち",
+          "floors": "21-24F",
+          "context": "嵐 · 追加使用"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-18",
+      "title": "モンスターハウスだ！",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "モンスターハウス",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": [
+        {
+          "catalog_id": "sequence-sys_monster",
+          "basis": "name_hint_only",
+          "evidence": "Name comparison only; no verified audio identity."
+        }
+      ]
+    },
+    {
+      "key": "wiki-row-19",
+      "title": "ステキなたべもの",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "カモネギ発見",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-20",
+      "title": "チョコレートやま（7-12F） / こもれびのいわば（B8-B15F）",
+      "source": "wiki",
+      "edition": "光 / 炎",
+      "uses": [
+        {
+          "place": "チョコレートやま",
+          "floors": "7-12F",
+          "context": "炎"
+        },
+        {
+          "place": "こもれびのいわば",
+          "floors": "B8-B15F",
+          "context": "光"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-21",
+      "title": "チョコレートやま（13-19F） / くもがくれのいわば（B8-B15F） / チョコレートづか（13-19F）",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "チョコレートやま",
+          "floors": "13-19F",
+          "context": "炎"
+        },
+        {
+          "place": "くもがくれのいわば",
+          "floors": "B8-B15F",
+          "context": "嵐"
+        },
+        {
+          "place": "チョコレートづか",
+          "floors": "13-19F",
+          "context": "光"
+        },
+        {
+          "place": "たからだにへのみち",
+          "floors": "B21-B24F",
+          "context": "炎 · 追加使用"
+        },
+        {
+          "place": "チョコレートじま",
+          "floors": "13-19F",
+          "context": "嵐 · 追加使用"
+        },
+        {
+          "place": "たからじまへのみち",
+          "floors": "B21-24F",
+          "context": "光 · 追加使用"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-22",
+      "title": "お…おいしい！",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "チョコ発見",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-23",
+      "title": "ひとりじめ",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "ケンタロスとチョコ",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-24",
+      "title": "チョコのうばいあい",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "チョコを巡る争い",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-25",
+      "title": "たからだにへのみち（B6-B12F） / ワクワクそうげん（6-11F） / あやしのたに",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "たからだにへのみち",
+          "floors": "B6-B12F",
+          "context": "炎"
+        },
+        {
+          "place": "ワクワクそうげん",
+          "floors": "6-11F",
+          "context": "嵐"
+        },
+        {
+          "place": "あやしのたに",
+          "floors": "",
+          "context": "光"
+        },
+        {
+          "place": "おがわのもり+たからやまへのみち",
+          "floors": "13-20F",
+          "context": "嵐 · 追加使用"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-26",
+      "title": "たからだにへのみち（B13-B20F） / チョコレートじま（7-12F） / キラキラそうげん（1-5F）",
+      "source": "wiki",
+      "edition": "光 / 嵐 / 炎",
+      "uses": [
+        {
+          "place": "たからだにへのみち",
+          "floors": "B13-B20F",
+          "context": "炎"
+        },
+        {
+          "place": "チョコレートじま",
+          "floors": "7-12F",
+          "context": "嵐"
+        },
+        {
+          "place": "キラキラそうげん",
+          "floors": "1-5F",
+          "context": "光"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-27",
+      "title": "このクッキーは、あんたにやるよ",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "村人の和解",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "wiki-row-28",
+      "title": "エンディング",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "スタッフロール",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": [
+        {
+          "catalog_id": "sequence-endroll",
+          "basis": "name_hint_only",
+          "evidence": "Name comparison only; no verified audio identity."
+        }
+      ]
+    },
+    {
+      "key": "wiki-row-29",
+      "title": "ボスバトル！",
+      "source": "wiki",
+      "edition": "版未指定",
+      "uses": [
+        {
+          "place": "伝説のポケモン戦",
+          "floors": "",
+          "context": "版未指定"
+        }
+      ],
+      "links": [
+        {
+          "catalog_id": "sequence-dun_bossfloor",
+          "basis": "static_script_scene_and_wiki_hint",
+          "evidence": "Static boss script references; Wiki scene hint only. Audio identity unverified."
+        }
+      ]
+    },
+    {
+      "key": "official-炎",
+      "title": "ポケモンビレッジ",
+      "source": "official",
+      "edition": "炎",
+      "uses": [
+        {
+          "place": "ポケモンビレッジ",
+          "context": "公式拠点名"
+        }
+      ],
+      "links": []
+    },
+    {
+      "key": "official-嵐",
+      "title": "ポケモンビーチ",
+      "source": "official",
+      "edition": "嵐",
+      "uses": [
+        {
+          "place": "ポケモンビーチ",
+          "context": "公式拠点名"
+        }
+      ],
+      "links": [
+        {
+          "catalog_id": "sequence-sys_map",
+          "basis": "location_only",
+          "evidence": "Official place name for 嵐; song title/identity not official."
+        }
+      ]
+    },
+    {
+      "key": "official-光",
+      "title": "ポケモンガーデン",
+      "source": "official",
+      "edition": "光",
+      "uses": [
+        {
+          "place": "ポケモンガーデン",
+          "context": "公式拠点名"
+        }
+      ],
+      "links": []
+    }
+  ],
+  "sources": {
+    "wiki": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html",
+    "official": "https://www.pokemon.co.jp/game/wii/dungeon/"
+  }
+}

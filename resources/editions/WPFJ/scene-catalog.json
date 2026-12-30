@@ -1,0 +1,545 @@
+{
+  "edition": "WPFJ",
+  "entries": [
+    {
+      "catalog_id": "sequence-ev_op",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "タイトル",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "タイトル [タイトル画面]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_menu",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "トップメニュー",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "トップメニュー [ロード・名前入力]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_map",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ポケモンビレッジ",
+      "title_status": "edition_candidate",
+      "title_evidence": "公式の拠点名を反映した仮題（公式BGM名ではない） | 公式サイトが炎の拠点名ポケモンビレッジを裏づける。曲の正式名ではない。嵐の本人試聴は炎には転用しない。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ポケモンビレッジ [炎版拠点名]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_5",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ぼうけんだんのテーマ",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | 静的なID20ひみつのとっくんじょうはbase27（marker code100）であり、嵐版の文脈や既存v18のID53記載と分ける。メンバー選抜の曲名は仮題。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ぼうけんだんのテーマ [メンバー選抜]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_forest",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "あやしのもり",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | あやしのもり7Fはdefault6だがlayout code1でbase27（ボスフロア）へ。通常はraw1-6。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "あやしのもり",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_bossfloor",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "おくそこにひそむもの",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | 炎側ID1 raw7、ID4 raw20、ID5 raw25のレイアウトoverrideでbase27。専用のdun_boss(29)とは別。Wikiのツボツボ発見という単一用途だけではない。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "おくそこにひそむもの [ツボツボ発見]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_4",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ぶじでよかったね",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ぶじでよかったね [ツボツボ救出]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_grassy_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ウキウキそうげん（1-6F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "暫定名（公式名ではない）。音楽Wikiはウキウキそうげん（1-5F）。一方、嵐WPAJ収録の炎相当データID2ではraw1–6がrule2・layout10–15・既定selector10・layout music code0。floor_offset=0、rawの階表示と実再生はこのIDでは未確認。炎のROM・音声がないため6Fの実切替は未確定。静的由来の仮題1-6FとWiki表記1-5Fを区別。出典：https://w.atwiki.jp/gamemusicbest100/pages/8226.html",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ウキウキそうげん（1-5F）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_forest_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ウキウキそうげん（7-11F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "暫定名（公式名ではない）。音楽Wikiはウキウキそうげん（6-11F）、チョコレートやま（1-6F）も同曲使用と記載。一方、嵐WPAJ収録の炎相当データID2ではraw7–11がrule3・layout16–20・既定selector7・layout music code0、floor_offset=0。raw6はselector10。階表示・動的上書き・炎の実再生未確認のため1階差は解消していない。静的由来の仮題7-11FとWiki表記6-11Fを区別。出典：https://w.atwiki.jp/gamemusicbest100/pages/8226.html",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ウキウキそうげん（6-11F） / チョコレートやま（1-6F） [でも使用]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_clear",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "いらいクリア！",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "いらいクリア！ [ダンジョンクリア]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_3",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ヤドキングちょうろうたおれる",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ヤドキングの倒れる場面はevent03のdown motionと再生要求で支持されるが、炎の場面再生は未検証。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ヤドキングたおれる [バッドエンド候補]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_grassy",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ゆうやけのいわば（B1-B7F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ゆうやけのいわば（B1-B7F）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_mount_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ゆうやけのいわば（B8-B15F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ゆうやけのいわば（B8-B15F）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_shop",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "カクレオンのおみせ",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "カクレオンのおみせ [カクレオン店舗]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_bazar",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ショップオープン",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | 開店場面との対応は候補。共通キーでも炎側の実行未確認。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ショップオープン [ヤドキング店舗開店]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_sea_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ぬまのたに",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ぬまのたに / たからだにへのみち（B1-B5F） [でも使用]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_sea",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ルビーのみずうみ（B1-B6F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ルビーのみずうみ（B1-B6F）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_sea_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ルビーのみずうみ（B7-B12F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ルビーのみずうみ（B7-B12F）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_monster",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "モンスターハウスだ！",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "モンスターハウスだ！ [モンスターハウス]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ステキなたべもの",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ステキなたべもの [カモネギ発見]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_mount_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "チョコレートやま（7-12F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "チョコレートやま（7-12F）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_mount",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "チョコレートやま（13-19F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | チョコレートやま20Fとたからだにへのみち25Fはdefault3からlayout code2/3でbase27へ切り替わる。Wikiの13-19Fと21-24Fに合う。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "チョコレートやま（13-19F） / たからだにへのみち（B21-B24F) [でも使用]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "お…おいしい！",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "お…おいしい！ [チョコ発見]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_fear",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ひとりじめ",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ひとりじめ [ケンタロスとチョコ]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_steal",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "チョコのうばいあい",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "チョコのうばいあい [チョコを巡る争い]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_forest_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "たからだにへのみち（B6-B12F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "たからだにへのみち（B6-B12F）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_grassy_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "たからだにへのみち（B13-B20F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "たからだにへのみち（B13-B20F）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_ed",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "このクッキーは、あんたにやるよ",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "このクッキーは、あんたにやるよ [村人の和解]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-endroll",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "エンディング",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | ",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "エンディング [スタッフロール]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_boss",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ボスバトル！",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wikiの仮題・ゲーム内地名からの編集候補（公式BGM名ではない） | 伝説ポケモン戦の専用キー。元曲との音響同一性・炎実ROMは未検証。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ボスバトル！ [伝説のポケモン戦]",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    }
+  ]
+}

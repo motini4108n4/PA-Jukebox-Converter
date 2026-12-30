@@ -1,0 +1,24 @@
+{
+  "Songs": [
+    {
+      "SongId": "sys_menu",
+      "Status": "inferred",
+      "TitleJa": "トップメニュー",
+      "TitleStatus": "user_listening_confirmed",
+      "TitleEvidence": "ユーザーが sys_menu / BGM_PW_SYS_MENU の20秒の試聴で「完璧すぎて感動」「この音源の名前トップメニューね」と確認。公式曲名や数値IDは未確認。",
+      "Select": "sys-menu-select.txt",
+      "Evidence": "BGM_PW_SYS_MENU sequence/program and local b.swd wave references; team-name screen and repeated AX playback observed. Shared waves may include effects. Numeric game song ID and sample-exact boundary unverified.",
+      "Metadata": "sys-menu-metadata.json"
+    },
+    {
+      "SongId": "sys_map",
+      "Status": "inferred",
+      "Select": "sys-map-select.txt",
+      "Metadata": "sys-map-metadata.json",
+      "Evidence": "BGM_PW_SYS_MAP matches observed beach introduction after the shared ev_ed prefix. Two referenced B-bank slots are absent; shared waves and numeric game ID unverified.",
+      "TitleJa": "ポケモンビーチ",
+      "TitleStatus": "user_listening_confirmed",
+      "TitleEvidence": "ユーザーは浜辺候補の実録音を「浜辺のBGMだーーー」と試聴確認し、「ポケモンビーチでいこう」と提案。採用名称は「ポケモンビーチ」。公式サイトは拠点名として確認。Wiki は仮曲名。公式曲名・数値 ID は未確認。"
+    }
+  ]
+}

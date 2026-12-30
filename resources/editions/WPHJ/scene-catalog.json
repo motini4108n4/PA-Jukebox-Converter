@@ -1,0 +1,545 @@
+{
+  "edition": "WPHJ",
+  "entries": [
+    {
+      "catalog_id": "sequence-ev_op",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "タイトル",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "起動時タイトル画面付近",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_menu",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "トップメニュー",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "トップメニュー・ロード画面・名前入力",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_map",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ポケモンガーデン",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ポケモンガーデン（拠点）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_5",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ぼうけんだんのテーマ",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "メンバー選抜・集合イベント、ヤドキング会話",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_forest",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "たからじまへのみち（B13-B20F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。 ID71 rule136のWiki主題を維持。ID68 rule128は副使用候補として記録。二重割当なし。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "たからじまへのみち(B13-B20F)；キラキラそうげん（6–11F）はWiki row08の別曲名だが静的rule128では本キー",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_bossfloor",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "おくそこにひそむもの",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 静的既定曲とイベント上書きを区別。ボス階の実使用断定不可。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ツボツボ発見、ボス前会話、ダンジョン最奥イベント。専用ボス曲29と区別",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_4",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ぶじでよかったね",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ツボツボ救出後",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_grassy_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "こおりのおか",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "こおりのおか",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_forest_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "こもれびのいわば（B1-B7F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。 Wiki row08主題キラキラそうげん6–11Fは静的rule128でselector6。光は副使用地こもれびのいわばB1-B7Fを採用候補とし、元仮題も残す。光実ROM確認で再評価。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "キラキラそうげん(6-11F)；こもれびのいわば(B1-B7F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_clear",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "いらいクリア！",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "依頼達成・ダンジョンクリア",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_3",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ヤドキングちょうろうたおれる",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ヤドキング倒れる場面候補、転倒モーション・SE後に曲要求",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_grassy",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "たからじまへのみち（B1-B5F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "たからじまへのみち(B1-B5F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_mount_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "チョコレートづか（7-12F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "チョコレートづか(7-12F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_shop",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "カクレオンのおみせ",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "カクレオンの店・商店",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_bazar",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ショップオープン",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ヤドキングのショップ開店候補",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_sea_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "キララのみずうみ（B7-B12F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "キララのみずうみ(B7-B12F)；チョコレートづか(1-6F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_sea",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "キララのみずうみ（B1-B6F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "キララのみずうみ(B1-B6F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_sea_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "たからじまへのみち（B6-B12F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。 Wiki原表記B6F-B12FをB6-B12Fに統一（階範囲変更なし）。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "たからじまへのみち(B6F-B12F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_monster",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "モンスターハウスだ！",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "モンスターハウス発生時",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_1",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ステキなたべもの",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "食べ物の話題・カモネギ発見",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_mount_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "こもれびのいわば（B8-B15F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "こもれびのいわば(B8-B15F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_mount",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "チョコレートづか（13-19F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。 静的既定曲とイベント上書きを区別。ボス階の実使用断定不可。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "チョコレートづか(13-19F)；たからじまへのみち(B21-24F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "お…おいしい！",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "チョコ発見・食事後の反応",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_fear",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ひとりじめ",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "ケンタロスのチョコ独り占め",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-sys_steal",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "チョコのうばいあい",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "チョコを巡る喧嘩・盗難時候補",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_forest_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "あやしのたに",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。 静的既定曲とイベント上書きを区別。ボス階の実使用断定不可。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "あやしのたに",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_grassy_2",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "キラキラそうげん（1-5F）",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。 raw階とB/F表記は同義と断定せず、Wiki表記を保持。最奥イベントで別曲へ切替可能性。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "キラキラそうげん(1-5F)",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-ev_ed",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "このクッキーは、あんたにやるよ",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "和解する村人、ヤドキングとカモネギ会話",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-endroll",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "エンディング",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "スタッフロール",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    },
+    {
+      "catalog_id": "sequence-dun_boss",
+      "game_song_id": null,
+      "static_table_index": null,
+      "category": "bgm_candidate",
+      "title_candidate": "ボスバトル！",
+      "title_status": "edition_candidate",
+      "title_evidence": "Wiki仮題／静的照合による編集候補（公式名未確認） | 光の実ROM・音源なし。正式曲名ではなくWiki/編集候補。",
+      "static_index_evidence": "Selector is a crosswalk candidate from WPAJ; this edition is not ROM-verified.",
+      "usage": [
+        {
+          "scene": "伝説のポケモン戦",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Wiki metadata and WPAJ static comparison only; edition playback unverified."
+        }
+      ]
+    }
+  ]
+}

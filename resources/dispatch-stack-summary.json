@@ -1,0 +1,51 @@
+{
+  "scope": "One WPAJ normal-play run. Stack addresses are return candidates, not game song IDs or proof of audible identity.",
+  "sequences": {
+    "sys_map": {
+      "starts": 1,
+      "distinct_chains": 1,
+      "nearest_returns": [
+        "80052B58"
+      ],
+      "static_name_matches": 0
+    },
+    "dun_forest": {
+      "starts": 1,
+      "distinct_chains": 1,
+      "nearest_returns": [
+        "80052B58"
+      ],
+      "static_name_matches": 0
+    },
+    "ev_op": {
+      "starts": 1,
+      "distinct_chains": 1,
+      "nearest_returns": [
+        "80052B58"
+      ],
+      "static_name_matches": 0
+    },
+    "endroll": {
+      "starts": 0,
+      "distinct_chains": 0,
+      "nearest_returns": [],
+      "static_name_matches": 1
+    },
+    "ev_5": {
+      "starts": 1,
+      "distinct_chains": 1,
+      "nearest_returns": [
+        "80052B58"
+      ],
+      "static_name_matches": 0
+    },
+    "sys_menu": {
+      "starts": 1,
+      "distinct_chains": 1,
+      "nearest_returns": [
+        "80052B58"
+      ],
+      "static_name_matches": 1
+    }
+  }
+}

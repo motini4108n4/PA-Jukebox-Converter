@@ -1,0 +1,227 @@
+{
+  "loop": {
+    "files": 30,
+    "normalized_absolute_includes": [
+      [
+        "AdventureOwnership.h",
+        "ProbeNoAudio.h"
+      ],
+      [
+        "AdventureSequenceProbe.h",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "AdventureSequenceRead.h",
+        "AdventureOwnership.h"
+      ],
+      [
+        "AXWii.cpp",
+        "AdventureOwnership.h"
+      ],
+      [
+        "AXWii.cpp",
+        "BoundaryContribution.h"
+      ],
+      [
+        "BreakPoints.cpp",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "DSP.cpp",
+        "DmaEvidence.h"
+      ],
+      [
+        "MainNoGUI.cpp",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "PowerPC.cpp",
+        "AdventureSequenceProbe.h"
+      ]
+    ],
+    "original_source_sha256": {
+      "AdventureCaptureStream.cpp": "d6682bdf1abc9605fe2d6b76bbfac7e13bd5a0f1ed92b398f5620e6866ad4f7b",
+      "AdventureOwnership.h": "64d9fd8276e449ce8d23080ba8cba35bfafaecd659357a3c9219e4fdaddbb48a",
+      "AdventureSequenceProbe.h": "03f96c130e5c23285c7c6bbc8de05d2539c0689fada7c0f51c1207f012dc9a9d",
+      "AdventureSequenceRead.h": "e8abc586aab98979b87d87b1b38e34919fbe526648bc87b222dff43c99264cc1",
+      "AlignmentEvidence.h": "8e0fca0dd77525826bfdbc81aa1e119604a87a2d42f0d11aba9efa48d899d4ce",
+      "AuxProvenance.h": "4793e9b4bc5319769d1d682bc9dc3d3702149de96dcb082cd5a24606b03be273",
+      "AXWii.cpp": "da7ee0473564a2dc17d81ee1c303518e76162f4eeb0000324098d2e3d4ed6d17",
+      "BoundaryContribution.h": "b2ec223b3f6949c7c87aea56d676f913b91e8a04b369e2d45efde32ecb761f3a",
+      "BreakPoints.cpp": "00e7f4bf96f0c41d9691ca04fea82769ed6054b09498cbf365f58a251b062742",
+      "CycleEvidence.h": "020d930a3ee44b81e38ab29892c13ad80720dc41b1e493a661437776d8026e80",
+      "DmaCapture.h": "d2413f199e4e7f399d8951618ba424014687c384231c47622b2d762e64aff89f",
+      "DmaEvidence.h": "c00bab83055b502b8cd8deb62ede112793ee13c72ea180390314387f9ea86079",
+      "DSP.cpp": "c7921b43ba3863c8a83084f71236ec007e4b24eb58b6172f5219ee0555a5474a",
+      "DVDInterface.cpp": "15e3379ed4cce899be5673ef03000811da0e3747682b273de4756f3bf0efb42a",
+      "FirstPassEvidence.h": "b9a25e3699bd30ba8dd11437f31a16b5c38f95b89b9470466a8e339798a3aeb5",
+      "IntroAudit.h": "c1697c38ca2dd4719b9f09f8caabfe0f55ea582698ed28f04257ce2d4cb5569d",
+      "LoopTargetEvidence.h": "adcdf59d40826d1715a661e26101b89f7b166810252f9b1ee4629634abcb4cdf",
+      "MainNoGUI.cpp": "abc06ad628e85210de5e97a6a050315ed4b436cba099afef6bd6deabae163498",
+      "NoteContributionEvidence.h": "318de74ed701464b2b5e50a4f327c6171dbe16e3a102b0ceb27aee20e514c093",
+      "OutputClockEvidence.h": "60cf4e79ceec8a882493fb059a60faa2b3b76b8b1c7f2b6e6455e9f7ed680d30",
+      "PlatformHeadless.cpp": "3302a52206ef90a9e838d4b73937e204290e7bacafdacb73f6069c43f751a700",
+      "PowerPC.cpp": "8ea7fc856232d3391445d7b03d180a83ddf323d1719789a4f94383a45157504b",
+      "ProbeAccounting.h": "440c775c05d9a468c475bd3914e9370d6962c073fc48aa0a0b6b52bae96be0fd",
+      "ProbeNoAudio.h": "d813223f7d8fd5ae382c1716f22e6fde2334603da1b285205f83b49203d32a4e",
+      "ProbeState.h": "84d2b168c0231586fb62f0a00cb20329db3753b34ac20fe91c5df40a0ed1a79c",
+      "RawReturnEvidence.h": "d4154adf319f26d9af3463b8bcbe9301fc829507f8bd080282907c79dbba29de",
+      "RenderEventEvidence.h": "5fb4ab7a139e4fa5b87fa1b24438cc76bcdc4457fd8211d952d542332926883b",
+      "SequenceClock.h": "5f9c72134575f2e939e0448875043d36784d1db976942f065e7e587ea1040082",
+      "SequenceIdentity.h": "8389ae33abe68db9fc16b8bb09c78bebc5e5de946e130bb1e76faec75458596d",
+      "StreamEvidence.h": "0c963ab9883c43037bb182d14681126026d9938b522207d54f483516c5f2418f"
+    },
+    "engine_sha256": "221cfbcd3f35d85a9e3231f1f07d38ae34c9df082b2f870e70afc41976f81e82",
+    "clean_build_verified": false
+  },
+  "terminal": {
+    "files": 30,
+    "normalized_absolute_includes": [
+      [
+        "AdventureOwnership.h",
+        "ProbeNoAudio.h"
+      ],
+      [
+        "AdventureSequenceProbe.h",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "AdventureSequenceRead.h",
+        "AdventureOwnership.h"
+      ],
+      [
+        "AXWii.cpp",
+        "AdventureOwnership.h"
+      ],
+      [
+        "AXWii.cpp",
+        "BoundaryContribution.h"
+      ],
+      [
+        "BreakPoints.cpp",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "DSP.cpp",
+        "DmaEvidence.h"
+      ],
+      [
+        "MainNoGUI.cpp",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "PowerPC.cpp",
+        "AdventureSequenceProbe.h"
+      ]
+    ],
+    "original_source_sha256": {
+      "AdventureCaptureStream.cpp": "d6682bdf1abc9605fe2d6b76bbfac7e13bd5a0f1ed92b398f5620e6866ad4f7b",
+      "AdventureOwnership.h": "445de2b175c4be321e7a22531aa11b1d06a074d6cbd92346245656dee0d56b53",
+      "AdventureSequenceProbe.h": "815d0d9c4f2f0597613d5de0ab42b909958e0f5ba1912a54f5ab091542e6dee2",
+      "AdventureSequenceRead.h": "579177968ba4dbf4cbe51898f0277dbced4ed63d122c8de445f45cad97639026",
+      "AlignmentEvidence.h": "8e0fca0dd77525826bfdbc81aa1e119604a87a2d42f0d11aba9efa48d899d4ce",
+      "AuxProvenance.h": "4793e9b4bc5319769d1d682bc9dc3d3702149de96dcb082cd5a24606b03be273",
+      "AXWii.cpp": "460e86aead87dea7295453fa15f836df5a9ffd7809ab298b9b517e77217e67cc",
+      "BoundaryContribution.h": "b2ec223b3f6949c7c87aea56d676f913b91e8a04b369e2d45efde32ecb761f3a",
+      "BreakPoints.cpp": "32e7c0f3403fc7f80655dcdbce369cf9949633b0a450e94e7e21703dbeb4a0da",
+      "CycleEvidence.h": "020d930a3ee44b81e38ab29892c13ad80720dc41b1e493a661437776d8026e80",
+      "DmaCapture.h": "d2413f199e4e7f399d8951618ba424014687c384231c47622b2d762e64aff89f",
+      "DmaEvidence.h": "c00bab83055b502b8cd8deb62ede112793ee13c72ea180390314387f9ea86079",
+      "DSP.cpp": "0a652c471f428f2eb47d3b7bf9d90bd88ba6bf2bcded2afb3b6f72b26f0928df",
+      "DVDInterface.cpp": "15e3379ed4cce899be5673ef03000811da0e3747682b273de4756f3bf0efb42a",
+      "FirstPassEvidence.h": "b9a25e3699bd30ba8dd11437f31a16b5c38f95b89b9470466a8e339798a3aeb5",
+      "IntroAudit.h": "c1697c38ca2dd4719b9f09f8caabfe0f55ea582698ed28f04257ce2d4cb5569d",
+      "LoopTargetEvidence.h": "adcdf59d40826d1715a661e26101b89f7b166810252f9b1ee4629634abcb4cdf",
+      "MainNoGUI.cpp": "04cbe5e5975315d3b1f969e0fcd7481b4a4751d7768b66920dd41e805b80df1e",
+      "NoteContributionEvidence.h": "318de74ed701464b2b5e50a4f327c6171dbe16e3a102b0ceb27aee20e514c093",
+      "OutputClockEvidence.h": "60cf4e79ceec8a882493fb059a60faa2b3b76b8b1c7f2b6e6455e9f7ed680d30",
+      "PlatformHeadless.cpp": "3302a52206ef90a9e838d4b73937e204290e7bacafdacb73f6069c43f751a700",
+      "PowerPC.cpp": "c67f71792d1ce9b7601d2ad0d6629e24143b38731ed1c2211375c55e4db9e171",
+      "ProbeAccounting.h": "440c775c05d9a468c475bd3914e9370d6962c073fc48aa0a0b6b52bae96be0fd",
+      "ProbeNoAudio.h": "d813223f7d8fd5ae382c1716f22e6fde2334603da1b285205f83b49203d32a4e",
+      "ProbeState.h": "84d2b168c0231586fb62f0a00cb20329db3753b34ac20fe91c5df40a0ed1a79c",
+      "RawReturnEvidence.h": "d4154adf319f26d9af3463b8bcbe9301fc829507f8bd080282907c79dbba29de",
+      "RenderEventEvidence.h": "5fb4ab7a139e4fa5b87fa1b24438cc76bcdc4457fd8211d952d542332926883b",
+      "SequenceClock.h": "5f9c72134575f2e939e0448875043d36784d1db976942f065e7e587ea1040082",
+      "SequenceIdentity.h": "2f7e822b221ef3f7ac657defb7e1960b954e45a9963b1f24263636ee9cf24145",
+      "StreamEvidence.h": "0c963ab9883c43037bb182d14681126026d9938b522207d54f483516c5f2418f"
+    },
+    "engine_sha256": "1779589a3f73d1a39a1c225a413bf026e8be05873726bf109abfca3925c263fc",
+    "clean_build_verified": false
+  },
+  "extended": {
+    "files": 30,
+    "normalized_absolute_includes": [
+      [
+        "AdventureOwnership.h",
+        "ProbeNoAudio.h"
+      ],
+      [
+        "AdventureSequenceProbe.h",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "AdventureSequenceRead.h",
+        "AdventureOwnership.h"
+      ],
+      [
+        "AXWii.cpp",
+        "AdventureOwnership.h"
+      ],
+      [
+        "AXWii.cpp",
+        "BoundaryContribution.h"
+      ],
+      [
+        "BreakPoints.cpp",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "DSP.cpp",
+        "DmaEvidence.h"
+      ],
+      [
+        "MainNoGUI.cpp",
+        "AdventureSequenceRead.h"
+      ],
+      [
+        "PowerPC.cpp",
+        "AdventureSequenceProbe.h"
+      ]
+    ],
+    "original_source_sha256": {
+      "AdventureCaptureStream.cpp": "d6682bdf1abc9605fe2d6b76bbfac7e13bd5a0f1ed92b398f5620e6866ad4f7b",
+      "AdventureOwnership.h": "dfd154638d71a9eefa942f946d215eeebb5d184f1b3c3bfcad92bcb36688483c",
+      "AdventureSequenceProbe.h": "b4a4667de424820b8908f107614b347a8f1d791ae23bcdc5de182f3249fdce15",
+      "AdventureSequenceRead.h": "d063a4cc27cfb40fce51955dfc03bcadf48b967bcfa21a3f8e5d4e5efa6766f7",
+      "AlignmentEvidence.h": "8e0fca0dd77525826bfdbc81aa1e119604a87a2d42f0d11aba9efa48d899d4ce",
+      "AuxProvenance.h": "4793e9b4bc5319769d1d682bc9dc3d3702149de96dcb082cd5a24606b03be273",
+      "AXWii.cpp": "f463522850f76ebe6690030ec20f11a4374122bbbe82a32f98dde2ef53d4f4f8",
+      "BoundaryContribution.h": "b2ec223b3f6949c7c87aea56d676f913b91e8a04b369e2d45efde32ecb761f3a",
+      "BreakPoints.cpp": "5365bc798fea81c801e1ae610957f966a2b1891cbde398f31e4b2650fb65946e",
+      "CycleEvidence.h": "020d930a3ee44b81e38ab29892c13ad80720dc41b1e493a661437776d8026e80",
+      "DmaCapture.h": "d1bb45284c577b6f309bc20dd6c7cd9bde3683551e61b9fd991926aa4c9b7c66",
+      "DmaEvidence.h": "a2e892016910a8df65b35f75ec86e0d0b3fb9ff5f761072a63a58b4978c2b4fa",
+      "DSP.cpp": "8b05d6031a0a1bf0bf5b2d248f620b213bca5206c55f4053a7536db20f27d948",
+      "DVDInterface.cpp": "15e3379ed4cce899be5673ef03000811da0e3747682b273de4756f3bf0efb42a",
+      "FirstPassEvidence.h": "b9a25e3699bd30ba8dd11437f31a16b5c38f95b89b9470466a8e339798a3aeb5",
+      "IntroAudit.h": "c1697c38ca2dd4719b9f09f8caabfe0f55ea582698ed28f04257ce2d4cb5569d",
+      "LoopTargetEvidence.h": "932955b112ec79a65c3fdb70c20633ac71fef8f6e98548717a8cf207acce48e1",
+      "MainNoGUI.cpp": "068cfe7fe8405ae9aa0b0ce4471abeb2baf2aa4c8e0c9f2a6291a7d8ca8459e9",
+      "NoteContributionEvidence.h": "318de74ed701464b2b5e50a4f327c6171dbe16e3a102b0ceb27aee20e514c093",
+      "OutputClockEvidence.h": "60cf4e79ceec8a882493fb059a60faa2b3b76b8b1c7f2b6e6455e9f7ed680d30",
+      "PlatformHeadless.cpp": "3302a52206ef90a9e838d4b73937e204290e7bacafdacb73f6069c43f751a700",
+      "PowerPC.cpp": "996ee5fe8541cb825801d4418d8a62392c223a00c77a8f6b3957f0c94f36b786",
+      "ProbeAccounting.h": "440c775c05d9a468c475bd3914e9370d6962c073fc48aa0a0b6b52bae96be0fd",
+      "ProbeNoAudio.h": "d813223f7d8fd5ae382c1716f22e6fde2334603da1b285205f83b49203d32a4e",
+      "ProbeState.h": "83292f980f1814f006257b9b98ec05fa82afedbea4f7a789b98a2dd1c0357f53",
+      "RawReturnEvidence.h": "d4154adf319f26d9af3463b8bcbe9301fc829507f8bd080282907c79dbba29de",
+      "RenderEventEvidence.h": "5fb4ab7a139e4fa5b87fa1b24438cc76bcdc4457fd8211d952d542332926883b",
+      "SequenceClock.h": "5f9c72134575f2e939e0448875043d36784d1db976942f065e7e587ea1040082",
+      "SequenceIdentity.h": "8389ae33abe68db9fc16b8bb09c78bebc5e5de946e130bb1e76faec75458596d",
+      "StreamEvidence.h": "0c963ab9883c43037bb182d14681126026d9938b522207d54f483516c5f2418f"
+    },
+    "engine_sha256": "83222ca8d09568569b678c9f2954234b9b2421d968f0cde505dfec90410d7521",
+    "clean_build_verified": false
+  }
+}

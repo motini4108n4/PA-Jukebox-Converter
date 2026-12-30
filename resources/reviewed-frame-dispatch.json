@@ -1,0 +1,485 @@
+{
+  "scope": "Manual local scene labels with approximate dispatch timing. Audio identity remains unverified.",
+  "rows": [
+    {
+      "run": "run-1",
+      "frame": 33480,
+      "scene": "冒険の記録・開始選択",
+      "basis": "保存記録と はじめから の選択表示",
+      "nominal_frame_seconds": 558.0,
+      "active_dispatch_candidates": [
+        {
+          "index": 25,
+          "sequence": "sys_menu"
+        }
+      ],
+      "nearest_start_candidates": [
+        {
+          "seconds": 608.2090685706447,
+          "index": 2,
+          "sequence": "sys_map"
+        },
+        {
+          "seconds": 782.867112580247,
+          "index": 21,
+          "sequence": "ev_5"
+        },
+        {
+          "seconds": 46.080584262002745,
+          "index": 25,
+          "sequence": "sys_menu"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-2",
+      "frame": 22680,
+      "scene": "ヤドキングの会話",
+      "basis": "話者名の表示。イベント全体は未特定",
+      "nominal_frame_seconds": 378.0,
+      "active_dispatch_candidates": [],
+      "nearest_start_candidates": [
+        {
+          "seconds": 391.275817600823,
+          "index": 21,
+          "sequence": "ev_5"
+        },
+        {
+          "seconds": 269.5708526186557,
+          "index": 2,
+          "sequence": "sys_map"
+        },
+        {
+          "seconds": 48.88338064197531,
+          "index": 25,
+          "sequence": "sys_menu"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-3",
+      "frame": 53880,
+      "scene": "ゼニガメの名前入力",
+      "basis": "名前入力画面とゼニガメの表示",
+      "nominal_frame_seconds": 898.0,
+      "active_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "nearest_start_candidates": [
+        {
+          "seconds": 1170.2973487078189,
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-4",
+      "frame": 100080,
+      "scene": "あやしのおか 1F メニュー",
+      "basis": "メニューの地名と1F表示",
+      "nominal_frame_seconds": 1668.0,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nearest_start_candidates": [
+        {
+          "seconds": 657.7853485432099,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 480.3648127722908,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-5",
+      "frame": 44760,
+      "scene": "あやしのおか 敗北結果",
+      "basis": "結果画面にあやしのおかと倒れた旨を表示",
+      "nominal_frame_seconds": 746.0,
+      "capture_seconds_estimate": 752.106,
+      "active_dispatch_candidates": [],
+      "capture_clock_dispatch_candidates": [],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [],
+        "5": []
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 766.1669331851851,
+          "index": 21,
+          "sequence": "ev_5"
+        },
+        {
+          "seconds": 813.6409471454047,
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-6",
+      "frame": 45240,
+      "scene": "帰還時のヤドキングの会話",
+      "basis": "ヤドキングが戻ってきたことに言及する画面",
+      "nominal_frame_seconds": 754.0,
+      "capture_seconds_estimate": 760.106,
+      "active_dispatch_candidates": [],
+      "capture_clock_dispatch_candidates": [],
+      "nominal_clock_controls": {
+        "-5": [],
+        "0": [],
+        "5": []
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 766.1669331851851,
+          "index": 21,
+          "sequence": "ev_5"
+        },
+        {
+          "seconds": 813.6409471454047,
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-7",
+      "frame": 45960,
+      "scene": "帰還後の会話場面",
+      "basis": "ゼニガメとソーナノ、ヤドキングの表示",
+      "nominal_frame_seconds": 766.0,
+      "capture_seconds_estimate": 772.117,
+      "active_dispatch_candidates": [],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [],
+        "0": [],
+        "5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 766.1669331851851,
+          "index": 21,
+          "sequence": "ev_5"
+        },
+        {
+          "seconds": 813.6409471454047,
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-8",
+      "frame": 46320,
+      "scene": "ヤドキングの会話",
+      "basis": "話者名の表示",
+      "nominal_frame_seconds": 772.0,
+      "capture_seconds_estimate": 778.218,
+      "active_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "0": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 766.1669331851851,
+          "index": 21,
+          "sequence": "ev_5"
+        },
+        {
+          "seconds": 813.6409471454047,
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-9",
+      "frame": 47040,
+      "scene": "ヤドキングの会話",
+      "basis": "話者名と会話画面",
+      "nominal_frame_seconds": 784.0,
+      "capture_seconds_estimate": 790.165,
+      "active_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "0": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 766.1669331851851,
+          "index": 21,
+          "sequence": "ev_5"
+        },
+        {
+          "seconds": 813.6409471454047,
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-10",
+      "frame": 48000,
+      "scene": "ツボツボ救助への会話",
+      "basis": "ヤドキングがツボツボを助ける意図を示す画面",
+      "nominal_frame_seconds": 800.0,
+      "capture_seconds_estimate": 806.122,
+      "active_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "0": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ],
+        "5": [
+          {
+            "index": 21,
+            "sequence": "ev_5"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 813.6409471454047,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 766.1669331851851,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-11",
+      "frame": 49200,
+      "scene": "ダンジョン1F 探索",
+      "basis": "1F HUDと探索表示。地名はこの画面では未確認",
+      "nominal_frame_seconds": 820.0,
+      "capture_seconds_estimate": 826.325,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 813.6409471454047,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 766.1669331851851,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    },
+    {
+      "run": "run-12",
+      "frame": 45360,
+      "scene": "ダンジョン1F 探索",
+      "basis": "1F HUDと探索表示。地名はこの画面では未確認",
+      "nominal_frame_seconds": 756.0,
+      "capture_seconds_estimate": 761.984,
+      "active_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "capture_clock_dispatch_candidates": [
+        {
+          "index": 6,
+          "sequence": "dun_forest"
+        }
+      ],
+      "nominal_clock_controls": {
+        "-5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "0": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ],
+        "5": [
+          {
+            "index": 6,
+            "sequence": "dun_forest"
+          }
+        ]
+      },
+      "nearest_start_candidates": [
+        {
+          "seconds": 661.7893407160494,
+          "index": 6,
+          "sequence": "dun_forest"
+        },
+        {
+          "seconds": 482.36692294513034,
+          "index": 21,
+          "sequence": "ev_5"
+        }
+      ],
+      "audio_identity_verified": false,
+      "exact_clock_alignment_verified": false
+    }
+  ]
+}

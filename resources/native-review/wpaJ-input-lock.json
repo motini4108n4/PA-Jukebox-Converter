@@ -1,0 +1,29 @@
+{
+  "scope": "Local WPAJ expanded content identity only",
+  "files": {
+    "00000000.app": {
+      "size": 190208,
+      "sha256": "0aaa983af3c30b6f1c0a591cd1beda690e4fb4f033a3e77d16801afb4f71fc75"
+    },
+    "00000001.app": {
+      "size": 2140608,
+      "sha256": "7d869bfdd0823155a23b348bc4bc8692b179a5dde52d2d4c3737b96d8d35d925"
+    },
+    "00000002.app": {
+      "size": 21889152,
+      "sha256": "bc46fa7bd20b58c6b9561a7e281308d7ebb59d26a2ef73c3637d3126a8e02ac8"
+    },
+    "00000005.app": {
+      "size": 9010,
+      "sha256": "6d7738c46ee9925249848ad95b7081088f0f52657ce4f377da3df2ab3ccd34ce"
+    },
+    "00000008.app": {
+      "size": 312576,
+      "sha256": "8b99a6a1681c23218312442c67e9c6100090b888174205892913215384886998"
+    },
+    "title.tmd": {
+      "size": 808,
+      "sha256": "685890a8afc24238f1c6eebce0038d7f09c5ec9dbf764f6bea8dd6687d6ce2cc"
+    }
+  }
+}

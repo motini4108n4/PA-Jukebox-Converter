@@ -1,0 +1,152 @@
+[
+  {
+    "selector": 15,
+    "order": 1,
+    "title": "タイトル"
+  },
+  {
+    "selector": 25,
+    "order": 2,
+    "title": "トップメニュー"
+  },
+  {
+    "selector": 2,
+    "order": 3,
+    "title": "ポケモンビーチ"
+  },
+  {
+    "selector": 21,
+    "order": 4,
+    "title": "冒険団のテーマ"
+  },
+  {
+    "selector": 6,
+    "order": 5,
+    "title": "あやしの丘"
+  },
+  {
+    "selector": 27,
+    "order": 6,
+    "title": "奥底に潜むもの"
+  },
+  {
+    "selector": 20,
+    "order": 7,
+    "title": "無事でよかったね"
+  },
+  {
+    "selector": 10,
+    "order": 8,
+    "title": "宝山への道（1-5F）"
+  },
+  {
+    "selector": 7,
+    "order": 9,
+    "title": "怪奇な岩場（1-8F）"
+  },
+  {
+    "selector": 26,
+    "order": 10,
+    "title": "依頼クリア！"
+  },
+  {
+    "selector": 19,
+    "order": 11,
+    "title": "ヤドキング長老倒れる"
+  },
+  {
+    "selector": 9,
+    "order": 12,
+    "title": "ワクワク草原（1-5F）"
+  },
+  {
+    "selector": 4,
+    "order": 13,
+    "title": "怪奇な岩場（9-16F）"
+  },
+  {
+    "selector": 22,
+    "order": 14,
+    "title": "カクレオンのお店"
+  },
+  {
+    "selector": 28,
+    "order": 15,
+    "title": "ショップオープン"
+  },
+  {
+    "selector": 13,
+    "order": 16,
+    "title": "ヒスイの湖（B1-B6F）"
+  },
+  {
+    "selector": 12,
+    "order": 17,
+    "title": "チョコレート島（1-6F）"
+  },
+  {
+    "selector": 14,
+    "order": 18,
+    "title": "ヒスイの湖（B7-B12F）"
+  },
+  {
+    "selector": 24,
+    "order": 19,
+    "title": "モンスターハウスだ！"
+  },
+  {
+    "selector": 17,
+    "order": 20,
+    "title": "素敵な食べ物"
+  },
+  {
+    "selector": 5,
+    "order": 21,
+    "title": "怪奇な岩場（17-24F）"
+  },
+  {
+    "selector": 3,
+    "order": 22,
+    "title": "雲隠れの岩場（B8-B15F）"
+  },
+  {
+    "selector": 18,
+    "order": 23,
+    "title": "お…美味しい！"
+  },
+  {
+    "selector": 32,
+    "order": 24,
+    "title": "独り占め"
+  },
+  {
+    "selector": 23,
+    "order": 25,
+    "title": "チョコの奪い合い"
+  },
+  {
+    "selector": 8,
+    "order": 26,
+    "title": "ワクワク草原（6-11F）"
+  },
+  {
+    "selector": 11,
+    "order": 27,
+    "title": "チョコレート島（7-12F）"
+  },
+  {
+    "selector": 1,
+    "order": 28,
+    "title": "このクッキーは、あんたにやるよ"
+  },
+  {
+    "selector": 16,
+    "order": 29,
+    "title": "エンディング"
+  },
+  {
+    "selector": 29,
+    "order": 30,
+    "title": "ボスバトル！"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "terminal/DmaCapture.h": {
+    "old": "95abbd766ecd7e9da1bcefa850cdd2b7bd49fb0b7aa1690a5b9f456c70697c08",
+    "new": "6c7837d0a4f965fa4aa58185cf5136adb69fe9a5a003489281a2f3aaa6a16b03"
+  },
+  "terminal/AdventureOwnership.h": {
+    "old": "695acf522c815fd75feefe5311d211803a5fbb2fde89a2c2086cf462d4f6a288",
+    "new": "b4adc155f8669a0c692acfc753e3ad0a788f196b2a2d828a4d84a6b52ff63a27"
+  },
+  "loop/DmaCapture.h": {
+    "old": "95abbd766ecd7e9da1bcefa850cdd2b7bd49fb0b7aa1690a5b9f456c70697c08",
+    "new": "6c7837d0a4f965fa4aa58185cf5136adb69fe9a5a003489281a2f3aaa6a16b03"
+  },
+  "loop/AdventureOwnership.h": {
+    "old": "4bdc6422b539e7199de6d20250036934c36207ba03a97bb75a74d4b595e64a4b",
+    "new": "d83a6c84a5cbd19b0745c5abf047509b731ed3a9c33a9d41ea18cd7172937a16"
+  },
+  "extended/DmaCapture.h": {
+    "old": "5e42baa34a2c6ad1517ef1bfc576a2ad1812b1a126b000be7f64ac7f00140ecd",
+    "new": "2b1b8c391aef2012489b7112b23e1d3e0e4db4bf3ce29216dcb6cce6ea0f6121"
+  },
+  "extended/AdventureOwnership.h": {
+    "old": "4bdc6422b539e7199de6d20250036934c36207ba03a97bb75a74d4b595e64a4b",
+    "new": "d83a6c84a5cbd19b0745c5abf047509b731ed3a9c33a9d41ea18cd7172937a16"
+  }
+}

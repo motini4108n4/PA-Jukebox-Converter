@@ -1,0 +1,179 @@
+{
+  "Entries": [
+    {
+      "End": "202C6D88",
+      "Loop": "202C3CB2",
+      "Looping": 0,
+      "Slot": 45
+    },
+    {
+      "End": "202C8305",
+      "Loop": "202C8064",
+      "Looping": 1,
+      "Slot": 46
+    },
+    {
+      "End": "202F808D",
+      "Loop": "202EBBF6",
+      "Looping": 1,
+      "Slot": 73
+    },
+    {
+      "End": "2030024F",
+      "Loop": "202FA004",
+      "Looping": 1,
+      "Slot": 74
+    },
+    {
+      "End": "2030C9EA",
+      "Loop": "203037EF",
+      "Looping": 1,
+      "Slot": 75
+    },
+    {
+      "End": "203AA2ED",
+      "Loop": "203A9978",
+      "Looping": 1,
+      "Slot": 727
+    },
+    {
+      "End": "203AC21A",
+      "Loop": "203ABBC9",
+      "Looping": 1,
+      "Slot": 728
+    },
+    {
+      "End": "203AE0AE",
+      "Loop": "203AD995",
+      "Looping": 1,
+      "Slot": 729
+    },
+    {
+      "End": "204257A2",
+      "Loop": "20424586",
+      "Looping": 1,
+      "Slot": 805
+    },
+    {
+      "End": "20428ED9",
+      "Loop": "204285E5",
+      "Looping": 1,
+      "Slot": 806
+    },
+    {
+      "End": "2042CDF4",
+      "Loop": "2042C502",
+      "Looping": 1,
+      "Slot": 807
+    },
+    {
+      "End": "2046F92D",
+      "Loop": "2046F288",
+      "Looping": 1,
+      "Slot": 819
+    },
+    {
+      "End": "20474877",
+      "Loop": "20473C8B",
+      "Looping": 1,
+      "Slot": 820
+    },
+    {
+      "End": "2047A3C8",
+      "Loop": "20479664",
+      "Looping": 1,
+      "Slot": 821
+    },
+    {
+      "End": "2047EBDC",
+      "Loop": "2047DE7B",
+      "Looping": 1,
+      "Slot": 822
+    },
+    {
+      "End": "20484654",
+      "Loop": "204839CB",
+      "Looping": 1,
+      "Slot": 823
+    },
+    {
+      "End": "2048900B",
+      "Loop": "2048897A",
+      "Looping": 1,
+      "Slot": 824
+    },
+    {
+      "End": "2048DDA2",
+      "Loop": "2048D045",
+      "Looping": 1,
+      "Slot": 825
+    },
+    {
+      "End": "2049373B",
+      "Loop": "20492A0E",
+      "Looping": 1,
+      "Slot": 826
+    },
+    {
+      "End": "20498AE5",
+      "Loop": "20497D79",
+      "Looping": 1,
+      "Slot": 827
+    },
+    {
+      "End": "2049E194",
+      "Loop": "2049D446",
+      "Looping": 1,
+      "Slot": 828
+    },
+    {
+      "End": "204A24FF",
+      "Loop": "204A179E",
+      "Looping": 1,
+      "Slot": 829
+    },
+    {
+      "End": "204A732F",
+      "Loop": "204A65C7",
+      "Looping": 1,
+      "Slot": 830
+    },
+    {
+      "End": "20509A89",
+      "Loop": "20508856",
+      "Looping": 1,
+      "Slot": 838
+    },
+    {
+      "End": "2050D006",
+      "Loop": "2050BE99",
+      "Looping": 1,
+      "Slot": 839
+    },
+    {
+      "End": "20510652",
+      "Loop": "2050F4C8",
+      "Looping": 1,
+      "Slot": 840
+    },
+    {
+      "End": "20513D12",
+      "Loop": "20512AFD",
+      "Looping": 1,
+      "Slot": 841
+    },
+    {
+      "End": "20517354",
+      "Loop": "2051611C",
+      "Looping": 1,
+      "Slot": 842
+    },
+    {
+      "End": "2051AA29",
+      "Loop": "205197EA",
+      "Looping": 1,
+      "Slot": 843
+    }
+  ],
+  "MissingSlots": []
+}

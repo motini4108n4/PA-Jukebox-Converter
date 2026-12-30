@@ -1,0 +1,1896 @@
+{
+  "edition": "WPAJ",
+  "notice": "WPAJ static SMD table indices. Runtime observation, title and scene evidence are separate.",
+  "sources": {
+    "fan": "https://w.atwiki.jp/gamemusicbest100/pages/8226.html",
+    "official": "https://www.pokemon.co.jp/game/wii/dungeon/",
+    "interview": "https://mobile.mysterydungeonwiki.com/wiki/Meta%3AAdventure_Squad_Developer%27s_Square_-_Misaki_Okibe"
+  },
+  "entries": [
+    {
+      "catalog_id": "sequence-ev_ed",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "このクッキーは、あんたにやるよ",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 ev_ed / ヘッダー BGM_PW_EV_ED.SM。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event06.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 1,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 1; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 10.549–123.956 秒（長さ 113.407 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 57,
+        "shared_bgm": 57,
+        "shared_excluded": 9,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 1,
+        "scripts": [
+          "event06.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-sys_map",
+      "game_song_id": null,
+      "category": "base",
+      "title_candidate": "ポケモンビーチ",
+      "usage": [
+        {
+          "scene": "ポケモンビーチ導入・会話",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "同一実行の画面と AX 発音時刻を照合。ev_ed と冒頭を共有。再現実行の分岐固有イベントは sys_map が 278/279、ev_ed が 25/217 一致。数値 ID と完全分離は未照合。"
+        },
+        {
+          "scene": "event01.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event02.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event03.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "ground01.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "ポケモンビーチ導入の会話（同一実行の近接観測）",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "Frame 36480; SMD lookup at nominal delta 0.209s. 画面と表参照の近接のみ。再生中の音・単独性は未確定。"
+        },
+        {
+          "scene": "ポケモンビーチ導入（開始呼び出し近接）",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence_source": "game_dispatch_visual",
+          "evidence": "Frame 36480; game-side dispatch and visual timing are approximate. Audible identity and natural sequence end remain unverified."
+        },
+        {
+          "scene": "ポケモンビーチ導入・ヤドキング会話",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-20400; 画面に砂浜とヤドキングの台詞。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        }
+      ],
+      "title_status": "user_listening_confirmed",
+      "title_evidence": "ユーザーが実録音を「浜辺のBGMだーーー」と確認し、「ポケモンビーチ」を採用。公式サイトで嵐版の拠点名を確認。公式曲名・数値ID・サンプル境界は未確認。",
+      "static_table_index": 2,
+      "runtime_index_observed": true,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 2; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 1. Game start dispatch observed: True; audible isolation and loop unverified. 今回の隔離実行で開始呼び出しを観測。画面との対応は推定。 名前解決の観測と実行時の数値曲 ID は別途未確認。 DS 由来の時間仮説 10.549–76.484 秒（長さ 65.934 秒）。実音声の境界は未検証。自動適用しません。 AX 波形開始の時刻照合で戻り候補 80/80 件が一致。 時刻倍率 0.999、許容差 0.0045 秒。 波形・プログラム対応は仮説。PCM 完全一致、BGM 単独性、数値曲 ID は未確認。 実行時の表索引照合は名前解決3件、開始3件。 独立した曲数値 ID は未確認。",
+      "playback_dispatch_observed": true,
+      "sequence_ax_evidence": {
+        "static_table_index": 2,
+        "scale_hypothesis": 0.999,
+        "fixed_shift_seconds": -0.429,
+        "tolerance_seconds": 0.0045,
+        "first_pass_holdout": {
+          "events": 22,
+          "matches": 22,
+          "controls": {
+            "-0.083": 0,
+            "-0.031": 2,
+            "-0.017": 4,
+            "0.017": 1,
+            "0.031": 0,
+            "0.083": 0
+          }
+        },
+        "return_candidate": {
+          "events": 80,
+          "matches": 80,
+          "controls": {
+            "-0.083": 3,
+            "-0.031": 1,
+            "-0.017": 2,
+            "0.017": 5,
+            "0.031": 5,
+            "0.083": 7
+          }
+        },
+        "cross_sequence_controls": [
+          {
+            "sequence": "sys_menu",
+            "holdout": {
+              "events": 23,
+              "matches": 0,
+              "controls": {
+                "-0.083": 0,
+                "-0.031": 0,
+                "-0.017": 0,
+                "0.017": 0,
+                "0.031": 0,
+                "0.083": 0
+              }
+            },
+            "return_candidate": {
+              "events": 48,
+              "matches": 0,
+              "controls": {
+                "-0.083": 0,
+                "-0.031": 0,
+                "-0.017": 0,
+                "0.017": 0,
+                "0.031": 0,
+                "0.083": 0
+              }
+            }
+          }
+        ],
+        "sample_exact_loop_verified": false,
+        "isolated_bgm_verified": false
+      },
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 3,
+        "start_dispatches": 3
+      },
+      "wave_reference_counts": {
+        "slots": 57,
+        "shared_bgm": 57,
+        "shared_excluded": 9,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 4,
+        "scripts": [
+          "event01.fsb",
+          "event02.fsb",
+          "event03.fsb",
+          "ground01.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_mount",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "くもがくれのいわば（B8-B15F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_mount / ヘッダー BGM_PW_DUN_MOUN。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 3,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 3; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–115.862 秒（長さ 115.862 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 73,
+        "shared_bgm": 71,
+        "shared_excluded": 12,
+        "missing_addresses": 2,
+        "missing_programs": 1
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_mount_1",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "かいきないわば（9-16F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_mount_1 / ヘッダー BGM_PW_DUN_MOUN。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 4,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 4; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–115.862 秒（長さ 115.862 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 73,
+        "shared_bgm": 73,
+        "shared_excluded": 14,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_mount_2",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "かいきないわば（17-24F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_mount_2 / ヘッダー BGM_PW_DUN_MOUN。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 5,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 5; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–115.862 秒（長さ 115.862 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 50,
+        "shared_bgm": 50,
+        "shared_excluded": 2,
+        "missing_addresses": 1,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_forest",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "あやしのおか",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_forest / ヘッダー BGM_PW_DUN_FORE。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "あやしのおか 1F",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-69960; 階層導入画面に名称と1Fを表示。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        },
+        {
+          "scene": "あやしのおか 1F チュートリアル",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-70080; 階段を探す操作説明と1F HUD。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        },
+        {
+          "scene": "あやしのおか 2F",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-75480; 階層導入画面に名称と2Fを表示。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        },
+        {
+          "scene": "あやしのおか 再入場後1F",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-91320; 再入場後の1F HUD。直前の冒険結果とメニューで名称を照合。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        },
+        {
+          "scene": "あやしのおか メニュー",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-94920; メニュー上部に名称を表示。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        },
+        {
+          "scene": "あやしのおか 1F 探索",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-98400; 同一実行の再入場とメニュー表示により照合。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        }
+      ],
+      "static_table_index": 6,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 6; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. 今回の隔離実行で開始呼び出しを観測。画面との対応は推定。 名前解決の観測と実行時の数値曲 ID は別途未確認。 DS 由来の時間仮説 10.544–113.877 秒（長さ 103.333 秒）。実音声の境界は未検証。自動適用しません。 AX 波形開始の時刻照合で戻り候補 197/204 件が一致。 時刻倍率 0.999、許容差 0.0045 秒。 波形・プログラム対応は仮説。PCM 完全一致、BGM 単独性、数値曲 ID は未確認。 別の通常プレイ実行で画面と開始状態を再照合。画面上の場面は確認済み、曲の可聴同一性と単独性は未確定。 実行時の表索引照合は名前解決0件、開始3件。 独立した曲数値 ID は未確認。",
+      "playback_dispatch_observed": true,
+      "title_status": "scene_hint_only",
+      "title_origin": "observed_location_and_wiki_hint",
+      "title_evidence": "ゲーム画面で場所名を確認。Wiki 行04の嵐版場所名と一致する仮題。公式曲名と音声の一致は未確認。",
+      "sequence_ax_evidence": {
+        "static_table_index": 6,
+        "scale_hypothesis": 0.999,
+        "fixed_shift_seconds": -0.429,
+        "tolerance_seconds": 0.0045,
+        "first_pass_holdout": {
+          "events": 74,
+          "matches": 74,
+          "controls": {
+            "-0.083": 6,
+            "-0.031": 1,
+            "-0.017": 6,
+            "0.017": 5,
+            "0.031": 3,
+            "0.083": 5
+          }
+        },
+        "return_candidate": {
+          "events": 204,
+          "matches": 197,
+          "controls": {
+            "-0.083": 15,
+            "-0.031": 13,
+            "-0.017": 17,
+            "0.017": 12,
+            "0.031": 13,
+            "0.083": 13
+          }
+        },
+        "cross_sequence_controls": [
+          {
+            "sequence": "sys_menu",
+            "holdout": {
+              "events": 56,
+              "matches": 0,
+              "controls": {
+                "-0.083": 0,
+                "-0.031": 2,
+                "-0.017": 1,
+                "0.017": 1,
+                "0.031": 2,
+                "0.083": 0
+              }
+            },
+            "return_candidate": {
+              "events": 116,
+              "matches": 4,
+              "controls": {
+                "-0.083": 7,
+                "-0.031": 4,
+                "-0.017": 2,
+                "0.017": 7,
+                "0.031": 86,
+                "0.083": 1
+              }
+            }
+          },
+          {
+            "sequence": "sys_map",
+            "holdout": {
+              "events": 70,
+              "matches": 2,
+              "controls": {
+                "-0.083": 2,
+                "-0.031": 5,
+                "-0.017": 4,
+                "0.017": 6,
+                "0.031": 6,
+                "0.083": 2
+              }
+            },
+            "return_candidate": {
+              "events": 191,
+              "matches": 8,
+              "controls": {
+                "-0.083": 4,
+                "-0.031": 4,
+                "-0.017": 3,
+                "0.017": 4,
+                "0.031": 4,
+                "0.083": 4
+              }
+            }
+          }
+        ],
+        "sample_exact_loop_verified": false,
+        "isolated_bgm_verified": false
+      },
+      "visual_ax_evidence": [
+        {
+          "frame": 49320,
+          "scene": "あやしのおか 1F メニュー",
+          "basis": "メニューに名称、HUDに1Fを表示",
+          "candidate_sequence_key": "dun_forest",
+          "nominal_frame_seconds": 822.0,
+          "active_dispatch_candidates": [
+            {
+              "table_index": 6,
+              "sequence_key": "dun_forest",
+              "start_seconds": 657.7853485432099
+            }
+          ],
+          "audible_identity_verified": false,
+          "sample_exact_loop_verified": false
+        },
+        {
+          "frame": 80880,
+          "scene": "あやしのおか 1F メニュー",
+          "basis": "メニューに名称、HUDに1Fを表示",
+          "candidate_sequence_key": "dun_forest",
+          "nominal_frame_seconds": 1348.0,
+          "active_dispatch_candidates": [
+            {
+              "table_index": 6,
+              "sequence_key": "dun_forest",
+              "start_seconds": 657.7853485432099
+            }
+          ],
+          "audible_identity_verified": false,
+          "sample_exact_loop_verified": false
+        },
+        {
+          "frame": 98400,
+          "scene": "あやしのおか 1F 探索",
+          "basis": "同一実行のメニューと連続した探索画面",
+          "candidate_sequence_key": "dun_forest",
+          "nominal_frame_seconds": 1640.0,
+          "active_dispatch_candidates": [
+            {
+              "table_index": 6,
+              "sequence_key": "dun_forest",
+              "start_seconds": 657.7853485432099
+            }
+          ],
+          "audible_identity_verified": false,
+          "sample_exact_loop_verified": false
+        }
+      ],
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 3
+      },
+      "wave_reference_counts": {
+        "slots": 78,
+        "shared_bgm": 78,
+        "shared_excluded": 26,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "selected_run_evidence": {
+        "return_matches": 195,
+        "return_events": 204,
+        "max_equal_frames": 71,
+        "window_frames": 960000,
+        "complete_bgm_isolation_verified": false,
+        "sample_exact_loop_verified": false
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_forest_1",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "かいきないわば（1-8F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_forest_1 / ヘッダー BGM_PW_DUN_FORE。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 7,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 7; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 10.544–113.877 秒（長さ 103.333 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 75,
+        "shared_bgm": 72,
+        "shared_excluded": 10,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_forest_2",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "ワクワクそうげん（6-11F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_forest_2 / ヘッダー BGM_PW_DUN_FORE。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 8,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 8; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 10.544–113.877 秒（長さ 103.333 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 71,
+        "shared_bgm": 71,
+        "shared_excluded": 13,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_grassy",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "ワクワクそうげん（1-5F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_grassy / ヘッダー BGM_PW_DUN_GRAS。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 9,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 9; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–111.864 秒（長さ 111.864 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 79,
+        "shared_bgm": 79,
+        "shared_excluded": 32,
+        "missing_addresses": 3,
+        "missing_programs": 1
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_grassy_1",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "たからやまへのみち（1-5F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_grassy_1 / ヘッダー BGM_PW_DUN_GRAS。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 10,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 10; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–155.294 秒（長さ 155.294 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 65,
+        "shared_bgm": 65,
+        "shared_excluded": 32,
+        "missing_addresses": 0,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_grassy_2",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "チョコレートじま（7-12F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_grassy_2 / ヘッダー BGM_PW_DUN_GRAS。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 11,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 11; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–111.864 秒（長さ 111.864 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 80,
+        "shared_bgm": 80,
+        "shared_excluded": 32,
+        "missing_addresses": 3,
+        "missing_programs": 1
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_sea",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "チョコレートじま（1-6F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_sea / ヘッダー BGM_PW_DUN_SEA.。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 12,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 12; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–125.607 秒（長さ 125.607 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 60,
+        "shared_bgm": 60,
+        "shared_excluded": 5,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_sea_1",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "ヒスイのみずうみ（B1-B6F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_sea_1 / ヘッダー BGM_PW_DUN_SEA_。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 13,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 13; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–125.607 秒（長さ 125.607 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 69,
+        "shared_bgm": 69,
+        "shared_excluded": 11,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_sea_2",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "ヒスイのみずうみ（B7-B12F）",
+      "usage": [
+        {
+          "scene": "ダンジョン関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_sea_2 / ヘッダー BGM_PW_DUN_SEA_。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 14,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 14; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–125.607 秒（長さ 125.607 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 40,
+        "shared_bgm": 40,
+        "shared_excluded": 11,
+        "missing_addresses": 0,
+        "missing_programs": 1
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-ev_op",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "タイトル",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 ev_op / ヘッダー BGM_PW_EV_OP.SM。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "嵐版タイトルロゴ（開始呼び出し近接）",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence_source": "game_dispatch_visual",
+          "evidence": "Frame 2400; game-side dispatch and visual timing are approximate. Audible identity and natural sequence end remain unverified."
+        }
+      ],
+      "static_table_index": 15,
+      "runtime_index_observed": true,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 15; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 1. Game start dispatch observed: True; audible isolation and loop unverified. / DOL 直接呼び出し 8019248C の引数文字列を限定的に照合。場面・可聴性は別途確認。 PPC 名前引数の静的候補 8019248C。実行と可聴性は別途確認が必要。 実行時の表索引照合は名前解決3件、開始3件。 独立した曲数値 ID は未確認。",
+      "playback_dispatch_observed": true,
+      "static_call_evidence": [
+        {
+          "callsite": "8019248C",
+          "argument_address": "8038F655",
+          "sequence_key": "ev_op",
+          "static_table_index": 15,
+          "basis": "Bounded r19 constant constructions and r4 addi; callee-saved ABI assumed."
+        }
+      ],
+      "ppc_direct_call_evidence": [
+        {
+          "callsite": "8019248C",
+          "argument_address": "8038F655",
+          "sequence_key": "ev_op",
+          "static_table_index": 15,
+          "basis": "Bounded r19 constant constructions and r4 addi; callee-saved ABI assumed."
+        }
+      ],
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 3,
+        "start_dispatches": 3
+      },
+      "wave_reference_counts": {
+        "slots": 69,
+        "shared_bgm": 69,
+        "shared_excluded": 17,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-endroll",
+      "game_song_id": null,
+      "category": "event",
+      "title_candidate": "エンディング",
+      "usage": [
+        {
+          "scene": "スタッフロール",
+          "scene_status": "unmatched",
+          "music_status": "inferred",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 endroll / ヘッダー BGM_PW_ENDROLL.。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "DOL 定数呼び出し 801ADEF8",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "Static filename constant passed to 80052A40; runtime scene and audible playback unverified."
+        },
+        {
+          "scene": "event06.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 16,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 16; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. PPC 名前引数の静的候補 801ADEF8。実行と可聴性は別途確認が必要。",
+      "title_status": "wiki_hint",
+      "title_evidence": "Wiki title compared by name only. Audio identity unverified.",
+      "playback_dispatch_observed": false,
+      "ppc_direct_call_evidence": [
+        {
+          "callsite": "801ADEF8",
+          "argument_address": "8039106E",
+          "sequence_key": "endroll",
+          "static_table_index": 16,
+          "basis": "Bounded straight-line PPC constant argument; execution unverified."
+        }
+      ],
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 69,
+        "shared_bgm": 69,
+        "shared_excluded": 17,
+        "missing_addresses": 2,
+        "missing_programs": 1
+      },
+      "script_literal_evidence": {
+        "count": 1,
+        "scripts": [
+          "event06.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-ev_1",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "ステキなたべもの",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 ev_1 / ヘッダー BGM_PW_EV1.SMD?。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event04.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event04_1.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 17,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 17; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–70.435 秒（長さ 70.435 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 51,
+        "shared_bgm": 46,
+        "shared_excluded": 10,
+        "missing_addresses": 0,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 2,
+        "scripts": [
+          "event04.fsb",
+          "event04_1.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-ev_2",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "お…おいしい！",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 ev_2 / ヘッダー BGM_PW_EV_2.SMD。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event04_1.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event05.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 18,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 18; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified.",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 69,
+        "shared_bgm": 69,
+        "shared_excluded": 25,
+        "missing_addresses": 2,
+        "missing_programs": 1
+      },
+      "script_literal_evidence": {
+        "count": 2,
+        "scripts": [
+          "event04_1.fsb",
+          "event05.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-ev_3",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "ヤドキングちょうろうたおれる",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 ev_3 / ヘッダー BGM_PW_EV3.SMD?。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event03.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 19,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 19; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.652–42.391 秒（長さ 41.739 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 15,
+        "shared_bgm": 15,
+        "shared_excluded": 11,
+        "missing_addresses": 0,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 1,
+        "scripts": [
+          "event03.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-ev_4",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "ぶじでよかったね",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 ev_4 / ヘッダー BGM_PW_EV_4.SMD。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event02.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event04_1.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 20,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 20; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified.",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 49,
+        "shared_bgm": 49,
+        "shared_excluded": 7,
+        "missing_addresses": 2,
+        "missing_programs": 1
+      },
+      "script_literal_evidence": {
+        "count": 2,
+        "scripts": [
+          "event02.fsb",
+          "event04_1.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-ev_5",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "ぼうけんだんのテーマ",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 ev_5 / ヘッダー BGM_PW_EV_5.SMD。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event01.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event02.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event03.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event04.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event04_1.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event05.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event_request.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "ツボツボ救出に向けたメンバー集合（開始呼び出し近接）",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence_source": "game_dispatch_visual",
+          "evidence": "Frame 46920; game-side dispatch and visual timing are approximate. Audible identity and natural sequence end remain unverified."
+        },
+        {
+          "scene": "ツボツボ救出の相談（停止未観測の候補）",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence_source": "game_dispatch_visual",
+          "evidence": "Frame 48000; game-side dispatch and visual timing are approximate. Audible identity and natural sequence end remain unverified."
+        },
+        {
+          "scene": "ヤドキングの不思議のダンジョン説明",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-67560; 森でヤドキングが不思議のダンジョンについて説明する台詞。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        },
+        {
+          "scene": "ヤドキングとの森の会話終盤",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "画面 frame-69000; ダンジョン導入直前のヤドキング画面。同一実行の開始・停止との近接。 時刻は概算で、可聴性・単独性・数値曲 ID は未確認。"
+        }
+      ],
+      "static_table_index": 21,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 21; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 1. Game start dispatch observed: True; audible isolation and loop unverified. 今回の隔離実行で開始呼び出しを観測。画面との対応は推定。 名前解決の観測と実行時の数値曲 ID は別途未確認。 DS 由来の時間仮説 0.000–65.197 秒（長さ 65.197 秒）。実音声の境界は未検証。自動適用しません。 別の通常プレイ実行で画面と開始状態を再照合。画面上の場面は確認済み、曲の可聴同一性と単独性は未確定。 実行時の表索引照合は名前解決6件、開始4件。 独立した曲数値 ID は未確認。",
+      "playback_dispatch_observed": true,
+      "title_status": "scene_hint_only",
+      "title_evidence": "Visual scene and nearby game start dispatch only. Audio identity unverified.",
+      "visual_ax_evidence": [
+        {
+          "frame": 33000,
+          "scene": "ゼニガメの名前確認",
+          "category": "team_selection",
+          "basis": "ゼニガメでいいですかという選択画面。開始状態との近接のみ",
+          "candidate_sequence_key": "ev_5",
+          "nominal_frame_seconds": 550.0,
+          "active_dispatch_candidates": [
+            {
+              "table_index": 21,
+              "sequence_key": "ev_5",
+              "start_seconds": 480.3648127722908
+            }
+          ],
+          "audible_identity_verified": false,
+          "sample_exact_loop_verified": false
+        }
+      ],
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 6,
+        "start_dispatches": 4
+      },
+      "wave_reference_counts": {
+        "slots": 67,
+        "shared_bgm": 67,
+        "shared_excluded": 21,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 10,
+        "scripts": [
+          "event01.fsb",
+          "event02.fsb",
+          "event03.fsb",
+          "event04.fsb",
+          "event04_1.fsb",
+          "event05.fsb",
+          "event_request.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "indexed_load_evidence": {
+        "edition": "WPAJ",
+        "table_index": 21,
+        "load_pc": "80052E2C",
+        "load_ticks": 259918538941,
+        "start_dispatch_ticks": 259918543687,
+        "basis": "read-control-verified.json",
+        "scene_verified": false,
+        "audio_isolation_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-sys_shop",
+      "game_song_id": null,
+      "category": "event",
+      "title_candidate": "カクレオンのおみせ",
+      "usage": [
+        {
+          "scene": "ショップ関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 sys_shop / ヘッダー BGM_PW_SYS_SHOP。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 22,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 22; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–78.000 秒（長さ 78.000 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 27,
+        "shared_bgm": 27,
+        "shared_excluded": 5,
+        "missing_addresses": 1,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-sys_steal",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "チョコのうばいあい",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 sys_steal / ヘッダー BGM_PW_SYS_STEE。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event04_1.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 23,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 23; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–68.000 秒（長さ 68.000 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 25,
+        "shared_bgm": 24,
+        "shared_excluded": 9,
+        "missing_addresses": 1,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 1,
+        "scripts": [
+          "event04_1.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-sys_monster",
+      "game_song_id": null,
+      "category": "event",
+      "title_candidate": "モンスターハウスだ！",
+      "usage": [
+        {
+          "scene": "モンスターハウス関連",
+          "scene_status": "unmatched",
+          "music_status": "inferred",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 sys_monster / ヘッダー BGM_PW_SYS_MONS。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 24,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 24; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 7.273–54.545 秒（長さ 47.273 秒）。実音声の境界は未検証。自動適用しません。",
+      "title_status": "wiki_hint",
+      "title_evidence": "Wiki title compared by name only. Audio identity unverified.",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 20,
+        "shared_bgm": 20,
+        "shared_excluded": 4,
+        "missing_addresses": 1,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-sys_menu",
+      "game_song_id": null,
+      "category": "menu",
+      "title_candidate": "トップメニュー",
+      "title_status": "user_listening_confirmed",
+      "title_evidence": "ユーザーがトップメニューの20秒試聴を「完璧すぎて感動」と評価し、名称を「トップメニュー」と確認。公式曲名・数値ID・サンプル境界は未確認。",
+      "usage": [
+        {
+          "scene": "チーム名入力・確認",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "同一実行の画面と AX 発音時刻を照合。sys_menu のプログラム参照と時刻が対応。共有波形とゲーム内数値 ID は未照合。"
+        },
+        {
+          "scene": "配信サービス告知（海辺の背景）（同一実行の近接観測）",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence": "Frame 2760; SMD lookup at nominal delta 0.181s. 画面と表参照の近接のみ。再生中の音・単独性は未確定。"
+        },
+        {
+          "scene": "WiiConnect24 配信告知（開始呼び出し近接）",
+          "scene_status": "observed",
+          "music_status": "inferred",
+          "evidence_source": "game_dispatch_visual",
+          "evidence": "Frame 2760; game-side dispatch and visual timing are approximate. Audible identity and natural sequence end remain unverified."
+        }
+      ],
+      "static_table_index": 25,
+      "runtime_index_observed": true,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 25; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 1. Game start dispatch observed: True; audible isolation and loop unverified. / DOL 直接呼び出し 8019290C の引数文字列を限定的に照合。場面・可聴性は別途確認。 DS 由来の時間仮説 0.000–27.692 秒（長さ 27.692 秒）。実音声の境界は未検証。自動適用しません。 AX 波形開始の時刻照合で戻り候補 110/116 件が一致。 時刻倍率 0.999、許容差 0.0045 秒。 波形・プログラム対応は仮説。PCM 完全一致、BGM 単独性、数値曲 ID は未確認。 PPC 名前引数の静的候補 8019290C。実行と可聴性は別途確認が必要。 実行時の表索引照合は名前解決3件、開始3件。 独立した曲数値 ID は未確認。",
+      "playback_dispatch_observed": true,
+      "static_call_evidence": [
+        {
+          "callsite": "8019290C",
+          "argument_address": "8038F670",
+          "sequence_key": "sys_menu",
+          "static_table_index": 25,
+          "basis": "Bounded r3 constant construction and r4 addi."
+        }
+      ],
+      "sequence_ax_evidence": {
+        "static_table_index": 25,
+        "scale_hypothesis": 0.999,
+        "fixed_shift_seconds": -0.429,
+        "tolerance_seconds": 0.0045,
+        "first_pass_holdout": {
+          "events": 56,
+          "matches": 51,
+          "controls": {
+            "-0.083": 1,
+            "-0.031": 0,
+            "-0.017": 2,
+            "0.017": 2,
+            "0.031": 2,
+            "0.083": 0
+          }
+        },
+        "return_candidate": {
+          "events": 116,
+          "matches": 110,
+          "controls": {
+            "-0.083": 4,
+            "-0.031": 0,
+            "-0.017": 2,
+            "0.017": 11,
+            "0.031": 21,
+            "0.083": 1
+          }
+        },
+        "cross_sequence_controls": [
+          {
+            "sequence": "sys_map",
+            "holdout": {
+              "events": 70,
+              "matches": 0,
+              "controls": {
+                "-0.083": 0,
+                "-0.031": 0,
+                "-0.017": 0,
+                "0.017": 0,
+                "0.031": 0,
+                "0.083": 0
+              }
+            },
+            "return_candidate": {
+              "events": 191,
+              "matches": 0,
+              "controls": {
+                "-0.083": 0,
+                "-0.031": 0,
+                "-0.017": 0,
+                "0.017": 0,
+                "0.031": 0,
+                "0.083": 0
+              }
+            }
+          }
+        ],
+        "sample_exact_loop_verified": false,
+        "isolated_bgm_verified": false
+      },
+      "ppc_direct_call_evidence": [
+        {
+          "callsite": "8019290C",
+          "argument_address": "8038F670",
+          "sequence_key": "sys_menu",
+          "static_table_index": 25,
+          "basis": "Bounded r3 constant construction and r4 addi."
+        }
+      ],
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 3,
+        "start_dispatches": 3
+      },
+      "wave_reference_counts": {
+        "slots": 29,
+        "shared_bgm": 29,
+        "shared_excluded": 17,
+        "missing_addresses": 0,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-sys_clear",
+      "game_song_id": null,
+      "category": "event",
+      "title_candidate": "いらいクリア！",
+      "usage": [
+        {
+          "scene": "クリア関連",
+          "scene_status": "unmatched",
+          "music_status": "inferred",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 sys_clear / ヘッダー BGM_PW_SYS_CLEA。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event_request.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 26,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 26; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 1.000–33.000 秒（長さ 32.000 秒）。実音声の境界は未検証。自動適用しません。",
+      "title_status": "wiki_hint",
+      "title_evidence": "Wiki title compared by name only. Audio identity unverified.",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 44,
+        "shared_bgm": 42,
+        "shared_excluded": 12,
+        "missing_addresses": 1,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 1,
+        "scripts": [
+          "event_request.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_bossfloor",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "おくそこにひそむもの",
+      "usage": [
+        {
+          "scene": "ボス階関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_bossfloor / ヘッダー BGM_PW_DUN_BOSS。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "boss_After.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_FAIYAA.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_FURIIZAA.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_GURAADON.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_HOUOU.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_KAIOOGA.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_MYUUTSUU.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_REJIAISU.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_REJIGIGASU.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_REJIROKKU.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_REJISUCHIR.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_REKKUUZA.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_RUGIA.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_SANDAA.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "boss_SEREBII.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event02.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event04_1.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        },
+        {
+          "scene": "event05.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 27,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 27; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–20.000 秒（長さ 20.000 秒）。実音声の境界は未検証。自動適用しません。",
+      "title_status": "wiki_hint",
+      "title_evidence": "Boss scripts refer to dun_bossfloor; Wiki scene hint only. Audio identity unverified.",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 16,
+        "shared_bgm": 15,
+        "shared_excluded": 3,
+        "missing_addresses": 1,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 36,
+        "scripts": [
+          "boss_After.fsb",
+          "boss_FAIYAA.fsb",
+          "boss_FURIIZAA.fsb",
+          "boss_GURAADON.fsb",
+          "boss_HOUOU.fsb",
+          "boss_KAIOOGA.fsb",
+          "boss_MYUUTSUU.fsb",
+          "boss_REJIAISU.fsb",
+          "boss_REJIGIGASU.fsb",
+          "boss_REJIROKKU.fsb",
+          "boss_REJISUCHIR.fsb",
+          "boss_REKKUUZA.fsb",
+          "boss_RUGIA.fsb",
+          "boss_SANDAA.fsb",
+          "boss_SEREBII.fsb",
+          "event02.fsb",
+          "event04_1.fsb",
+          "event05.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-sys_bazar",
+      "game_song_id": null,
+      "category": "event",
+      "title_candidate": "ショップオープン",
+      "usage": [
+        {
+          "scene": "ショップ関連",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 sys_bazar / ヘッダー BGM_PW_SYS_BAZA。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event_request.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 28,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 28; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 0.000–84.000 秒（長さ 84.000 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 24,
+        "shared_bgm": 21,
+        "shared_excluded": 17,
+        "missing_addresses": 0,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 2,
+        "scripts": [
+          "event_request.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-dun_boss",
+      "game_song_id": null,
+      "category": "dungeon",
+      "title_candidate": "ボスバトル！",
+      "usage": [
+        {
+          "scene": "ボス関連",
+          "scene_status": "unmatched",
+          "music_status": "inferred",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 dun_boss / ヘッダー BGM_PW_DUN_BOSS。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        }
+      ],
+      "static_table_index": 29,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 29; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified.",
+      "title_status": "legacy_hint",
+      "title_evidence": "Legacy candidate only. Audio identity unverified.",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 33,
+        "shared_bgm": 31,
+        "shared_excluded": 5,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 0,
+        "scripts": [],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    },
+    {
+      "catalog_id": "sequence-ev_fear",
+      "game_song_id": null,
+      "category": "unknown",
+      "title_candidate": "ひとりじめ",
+      "usage": [
+        {
+          "scene": "未照合",
+          "scene_status": "unmatched",
+          "music_status": "unmatched",
+          "evidence": "嵐版 U8 の SMD ヘッダーを確認 0x0415 / BE。 ファイル名 ev_fear / ヘッダー BGM_PW_EV_FEAR.。ファイル名はゲーム曲 ID や実行時の使用場面を証明しない。"
+        },
+        {
+          "scene": "event04_1.fsb（PlayBGM 静的参照）",
+          "scene_status": "inferred",
+          "music_status": "inferred",
+          "evidence": "SIR0 script literal; actual execution and scene unverified."
+        }
+      ],
+      "static_table_index": 32,
+      "runtime_index_observed": false,
+      "static_index_evidence": "WPAJ DOL SMD filename table index 32; name lookup 80052580 / indexed load 80052E2C. Runtime scene and audio isolation are separate. Observed name requests: 0. Game start dispatch observed: False; audible isolation and loop unverified. DS 由来の時間仮説 3.158–28.421 秒（長さ 25.263 秒）。実音声の境界は未検証。自動適用しません。",
+      "playback_dispatch_observed": false,
+      "runtime_lookup_dispatch": {
+        "lookup_observations": 0,
+        "start_dispatches": 0
+      },
+      "wave_reference_counts": {
+        "slots": 36,
+        "shared_bgm": 35,
+        "shared_excluded": 3,
+        "missing_addresses": 2,
+        "missing_programs": 0
+      },
+      "script_literal_evidence": {
+        "count": 1,
+        "scripts": [
+          "event04_1.fsb"
+        ],
+        "status": "static_pattern_only",
+        "execution_verified": false
+      },
+      "OneShotVerified": false,
+      "OneShotEvidence": null
+    }
+  ]
+}

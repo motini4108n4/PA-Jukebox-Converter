@@ -1,0 +1,16 @@
+{
+  "engines": {
+    "loop": "7d1405d083cb8b6da8d188eca5da983c8457c4597ce38f504a4891cdb62bac80",
+    "terminal": "a01f819a73fd929120bd92d9535891b80d4f1de1a91a4d9058cc872bb9790e22",
+    "extended": "067140d536664d1b07f329ef0b78a816807f844bcb9c5d78c4cf4b2e3ab5daf9"
+  },
+  "source_delta_sha256": "016c78653037093a9819b886dc6361877a8e2416bca80d40261f4b90f5b54e51",
+  "independent_pair_sha256": "aa8832b38b2862da643f5b3162e6b61198b83c2d8a8c50e7c7f9316b94f51013",
+  "independent_replay_sha256": "586fca26ee399cc0d077ee48cea1754e1a3433c675bb5450ea243550b89b078a",
+  "profile_binary_included": false,
+  "private_path_hits": 0,
+  "release": false,
+  "practical_alac_report_sha256": "33633e2c28c9942a3354546595a7c8426640ba0a48ef31f25a0371f7adf38e62",
+  "practical_alac_42_exact": true,
+  "practical_elapsed_seconds": 329.87357759999577
+}

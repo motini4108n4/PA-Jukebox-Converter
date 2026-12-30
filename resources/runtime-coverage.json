@@ -1,0 +1,2421 @@
+{
+  "scope": "Runtime SMD table indices at observed lookup/dispatch hooks. These are not independently verified game song IDs or audible identities.",
+  "sequences": {
+    "ev_ed": {
+      "static_table_index": 1,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "sys_map": {
+      "static_table_index": 2,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "4": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "5": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "6": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "7": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "11": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "12": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        }
+      }
+    },
+    "dun_mount": {
+      "static_table_index": 3,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_mount_1": {
+      "static_table_index": 4,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_mount_2": {
+      "static_table_index": 5,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_forest": {
+      "static_table_index": 6,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 2,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 2,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_forest_1": {
+      "static_table_index": 7,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_forest_2": {
+      "static_table_index": 8,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_grassy": {
+      "static_table_index": 9,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_grassy_1": {
+      "static_table_index": 10,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_grassy_2": {
+      "static_table_index": 11,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_sea": {
+      "static_table_index": 12,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_sea_1": {
+      "static_table_index": 13,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_sea_2": {
+      "static_table_index": 14,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "ev_op": {
+      "static_table_index": 15,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "4": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "5": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "6": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "7": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "10": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "11": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "12": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192490"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        }
+      }
+    },
+    "endroll": {
+      "static_table_index": 16,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "ev_1": {
+      "static_table_index": 17,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "ev_2": {
+      "static_table_index": 18,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "ev_3": {
+      "static_table_index": 19,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "ev_4": {
+      "static_table_index": 20,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "ev_5": {
+      "static_table_index": 21,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 2,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "4": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "5": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "6": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "7": {
+          "lookup_observations": 2,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 3,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 2,
+          "starts_with_lookup_in_prior_second": 2
+        },
+        "11": {
+          "lookup_observations": 2,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "12": {
+          "lookup_observations": 3,
+          "lookup_callers": [
+            "8013F5D8"
+          ],
+          "start_dispatches": 2,
+          "starts_with_lookup_in_prior_second": 2
+        }
+      }
+    },
+    "sys_shop": {
+      "static_table_index": 22,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "sys_steal": {
+      "static_table_index": 23,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "sys_monster": {
+      "static_table_index": 24,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "sys_menu": {
+      "static_table_index": 25,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "4": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "5": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "6": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "7": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "10": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "11": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        },
+        "12": {
+          "lookup_observations": 1,
+          "lookup_callers": [
+            "80192910"
+          ],
+          "start_dispatches": 1,
+          "starts_with_lookup_in_prior_second": 1
+        }
+      }
+    },
+    "sys_clear": {
+      "static_table_index": 26,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_bossfloor": {
+      "static_table_index": 27,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "sys_bazar": {
+      "static_table_index": 28,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "dun_boss": {
+      "static_table_index": 29,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    },
+    "ev_fear": {
+      "static_table_index": 32,
+      "game_song_id": null,
+      "runs": {
+        "1": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "2": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "3": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "4": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "5": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "6": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "7": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "8": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "9": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "10": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "11": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        },
+        "12": {
+          "lookup_observations": 0,
+          "lookup_callers": [],
+          "start_dispatches": 0,
+          "starts_with_lookup_in_prior_second": 0
+        }
+      }
+    }
+  }
+}
