@@ -6,6 +6,8 @@ import argparse,hashlib,json,os,queue,shutil,subprocess,tempfile,time,wave,sys,s
 from contextlib import contextmanager
 import convert_rom as c
 from cpu_core_slots import available_core_slots
+from metadata_cli import load_cover
+from tag_backend import write_tags
 HASH=lambda b:hashlib.sha256(b).hexdigest()
 def req(ok,msg):c.require(ok,msg) 
 def prune_generated_capture(folder):
@@ -109,7 +111,11 @@ def export(b,info,row,out,a,stop):
  if a.format=='flac':cmd+=['-compression_level',str(a.flac_level)]
  subprocess.run(cmd+[str(tmp)],check=True,creationflags=c.FLAGS)
  meta.write_text(json.dumps({'Tags':tags,'Cover':str(a.cover) if a.cover else None},ensure_ascii=False),encoding='utf8')
- subprocess.run([str(writer),str(tmp),str(meta)],check=True,creationflags=c.FLAGS)
+ if hasattr(a,'cover_payload'):
+  cover,mime=a.cover_payload
+  write_tags(str(tmp),tags,cover,mime)
+ else:
+  subprocess.run([str(writer),str(tmp),str(meta)],check=True,creationflags=c.FLAGS)
  subprocess.run([str(ff),'-nostdin','-v','error','-n','-i',str(tmp),'-map','0:a:0','-c:a','pcm_s16le',str(dec)],check=True,creationflags=c.FLAGS)
  with wave.open(str(dec),'rb') as z:req((z.getframerate(),z.getnchannels(),z.getsampwidth())==(32000,2,2),'decoded sample format');decoded=z.readframes(z.getnframes())
  lossless=a.format!='mp3'
@@ -119,7 +125,7 @@ def export(b,info,row,out,a,stop):
  cover_exact=None
  if a.cover and a.cover.suffix.lower() in ('.png','.jpg','.jpeg'):
   packets=json.loads(subprocess.check_output([str(probe),'-v','error','-select_streams','v:0','-show_packets','-show_data_hash','sha256','-show_entries','packet=data_hash','-of','json',str(tmp)],creationflags=c.FLAGS)).get('packets',[])
-  cover_exact=len(packets)==1 and packets[0]['data_hash'].lower()=='sha256:'+c.sha(a.cover)
+  cover_exact=len(packets)==1 and packets[0]['data_hash'].lower()=='sha256:'+(HASH(a.cover_payload[0]) if hasattr(a,'cover_payload') else c.sha(a.cover))
   req(cover_exact,'cover bytes mismatch')
  req(not stop.exists(),'cancelled')
  src.unlink();dec.unlink();meta.unlink();tmp.rename(f);unit.rmdir()
@@ -129,6 +135,15 @@ def main():
  for k,d in [('artist',''),('album',''),('genre','Soundtrack'),('composer',load(c.ROOT/'verified-native-baseline.json')['tags']['composer'])]:p.add_argument('--'+k,default=d)
  a=p.parse_args();rom=a.rom.resolve();out=a.out.resolve();edition,digest,known=c.check(rom,a.edition);req(not out.exists(),'unused output directory required');req(1<=a.workers<=6,'workers 1..6');req(a.cover is None or (a.cover.is_file() and a.format!='wav'),'cover unsupported or missing')
  if a.cover:a.cover=a.cover.resolve()
+ a.cover_payload=(None,'image/png')
+ if a.cover:
+  # Read the user's original cover once, verify the private snapshot, reuse exact bytes.
+  raw=a.cover.read_bytes()
+  with tempfile.TemporaryDirectory(prefix='pa-cover-') as td:
+   snapshot=Path(td)/('cover'+a.cover.suffix.lower());snapshot.write_bytes(raw)
+   subprocess.run([str(c.BASE/'tools/metadata-tag/metadata-tag.exe'),'--validate-cover',str(snapshot)],check=True,creationflags=c.FLAGS)
+   a.cover_payload=load_cover(snapshot)
+   req(a.cover_payload[0]==raw,'cover snapshot mismatch')
  bpath=c.ROOT/'verified-native-baseline.json';base=load(bpath)
  req(base['replay_validated'] and len(base['entries'])==30 and all(x['dual_control_proven'] and x['lossless_readback_proven'] for x in base['entries']) and base['rom_sha256']==c.LOCK['wad_sha256'] and base['engines']==c.LOCK['engines'] and base['input_schedule_sha256']==c.sha(c.ROOT/'fixed_input_schedule.txt'),'baseline not verified for this revision')
  lock={x['selector']:x for x in base['entries']}
@@ -150,7 +165,7 @@ def main():
  out.mkdir(parents=True);qa=out/'private-qa';qa.mkdir();stop=out/'stop.request';started=time.monotonic();results=[];failed=[];cancelled=[];budget=SpaceBudget(out)
  def capture_one(rom,folder,n,kind,mode,stop,slot):
   with budget.reserve(capture_need(kind)):solo(rom,folder,n,kind,mode,stop,slot)
- atomic(out/'job-settings.json',{'schema':3,'baseline_sha256':c.sha(bpath),'input_schedule_sha256':base['input_schedule_sha256'],'rom_sha256':digest,'edition':edition,'known_storm_baseline':known,'estimated_required_bytes':estimated,'free_at_start_bytes':free,'engines':base['engines'],'format':a.format,'mode':a.mode,'cycles':a.cycles,'workers':num,'full_control':a.full_control,'keep_evidence':a.keep_evidence,'selected':[r['selector'] for r in rows],'cover_sha256':c.sha(a.cover) if a.cover else None})
+ atomic(out/'job-settings.json',{'schema':3,'baseline_sha256':c.sha(bpath),'input_schedule_sha256':base['input_schedule_sha256'],'rom_sha256':digest,'edition':edition,'known_storm_baseline':known,'estimated_required_bytes':estimated,'free_at_start_bytes':free,'engines':base['engines'],'format':a.format,'mode':a.mode,'cycles':a.cycles,'workers':num,'full_control':a.full_control,'keep_evidence':a.keep_evidence,'selected':[r['selector'] for r in rows],'cover_sha256':HASH(a.cover_payload[0]) if a.cover else None})
  def task(row):
   n=row['selector'];slot=slots.get()
   if stop.exists():slots.put(slot);return None,{'selector':n,'reason':'cancelled'}

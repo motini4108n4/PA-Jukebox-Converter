@@ -1,4 +1,4 @@
-# PA-Jukebox Converter v1.0
+# PA-Jukebox Converter v1.1
 
 A Windows x64 soundtrack conversion tool for Pokémon Mystery Dungeon: Adventure Squad. No game, ROM, extracted soundtrack or cover art is bundled. Use your own local materials.
 

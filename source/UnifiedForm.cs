@@ -476,7 +476,7 @@ public class UnifiedForm : Form {
     }
     void Localize() {
         changing=true;
-        Text=Language.Get("app")+" v1.0";
+        Text=Language.Get("app")+" v1.1";
         foreach(var p in labels) p.Key.Text=Language.Get(p.Value);
         foreach(var p in labels) if(p.Value=="native-review") p.Key.Text=Language.NativeReviewNames[Language.Current];
         foreach(var p in choices) {

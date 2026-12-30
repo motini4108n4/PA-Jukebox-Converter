@@ -1,0 +1,8 @@
+{
+  "runtime": "shared CPython 3.13.17 embeddable",
+  "mutagen_version": "1.48.1",
+  "mutagen_source_archive": "Mutagen-1.48.1-Source-no-test-media.zip",
+  "sha256": "0007dff65e182546b78aa1138d89b61d4e054ab6c59bf7769a79224dd2de99c0",
+  "python_provenance": "python-runtime-provenance.json",
+  "metadata": "Mutagen source modules unchanged; .NET PNG/JPEG cover verification; persistent/embedded metadata processing"
+}

@@ -1,4 +1,4 @@
-# PA-Jukebox Converter v1.0
+# PA-Jukebox Converter v1.1
 
 Windows x64 用のポケモン不思議のダンジョン 嵐・炎・光の冒険団のサントラ作成ツールです。ゲーム、ROM、音声、カバーアートは同梱していません。自分で用意した素材を使ってください。
 

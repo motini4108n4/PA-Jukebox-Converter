@@ -188,7 +188,7 @@ public static class Pipeline {
         if(Double.IsNaN(n)||Double.IsInfinity(n)||n<0) throw new InvalidDataException("Invalid "+name);
         return n;
     }
-    static Result Export(Batch b,Track t,string dest,CancellationToken token) {
+    static Result Export(Batch b,Track t,string dest,CancellationToken token,MetadataServer server) {
         Result r=new Result { Id=t.Id, Output=dest };
         string temp=Path.Combine(b.Output,".adventure-"+Guid.NewGuid().ToString("N"));
         bool ownTemp=false, nonLoopOnce=false; string loopNote=null;
@@ -393,7 +393,7 @@ public static class Pipeline {
             if(t.Number.HasValue) tags["track"]=t.Number.Value.ToString(Inv);
             string metadata=Path.Combine(temp,"metadata.json");
             File.WriteAllText(metadata,Json(new { Tags=tags,Cover=b.Cover }),new UTF8Encoding(false));
-            Encode(b.MetadataWriter,new List<string> { encoded,metadata },token,temp);
+            if(server!=null) server.Write(encoded,metadata,token); else Encode(b.MetadataWriter,new List<string> { encoded,metadata },token,temp);
             token.ThrowIfCancellationRequested();
             File.Move(encoded,dest); r.State="ok"; r.Detail="Exported; status="+status+(nonLoopOnce?"; non-loop exported once":"")+
                 (loopNote==null?"":"; WARNING: "+loopNote)+(r.Peak==0?"; WARNING: silent PCM":"");
@@ -482,19 +482,21 @@ public static class Pipeline {
         string[] paths=b.Tracks.Select(t=>Path.Combine(b.Output,SafeId(t.Id)+Ext(t.Format??b.Format))).ToArray();
         if(paths.Distinct(StringComparer.OrdinalIgnoreCase).Count()!=paths.Length) throw new InvalidDataException("Duplicate output filenames.");
         foreach(Track t in b.Tracks) if(String.IsNullOrWhiteSpace(t.Input) || paths.Contains(Path.GetFullPath(t.Input),StringComparer.OrdinalIgnoreCase)) throw new InvalidDataException("Missing input or input/output collision.");
-        string staging=null; bool ownStaging=false;
+        string staging=null; bool ownStaging=false; MetadataServer server=null;
         try {
             if(b.Tracks.Any(t=>!String.IsNullOrWhiteSpace(t.Member))) {
                 staging=Path.Combine(b.Output,".adventure-input-"+Guid.NewGuid().ToString("N"));
                 if(Directory.Exists(staging) || File.Exists(staging)) throw new IOException("Staging path exists.");
                 Directory.CreateDirectory(staging); ownStaging=true; ContainerReader.Prepare(b,staging,token);
             }
+            if(MetadataServer.IsBundled(b.MetadataWriter)) { MetadataServer.ValidateCover(b.Cover); server=new MetadataServer(b.MetadataWriter); }
             Result[] results=new Result[b.Tracks.Length];
             Parallel.For(0,b.Tracks.Length,new ParallelOptions { MaxDegreeOfParallelism=b.Parallelism },delegate(int i) {
-                results[i]=Export(b,b.Tracks[i],paths[i],token); if(progress!=null) progress(results[i]);
+                results[i]=Export(b,b.Tracks[i],paths[i],token,server); if(progress!=null) progress(results[i]);
             });
             return results;
         } finally {
+            if(server!=null)server.Dispose();
             if(ownStaging && Directory.Exists(staging)) { try { Directory.Delete(staging,true); } catch(IOException) {} catch(UnauthorizedAccessException) {} }
         }
     }

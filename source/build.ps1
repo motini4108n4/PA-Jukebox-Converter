@@ -8,7 +8,7 @@ $cli = Join-Path $destination 'AdventureExport.exe'
 $native = Join-Path $destination 'AdventureNativeReview.exe'
 if ((Test-Path -LiteralPath $gui) -or (Test-Path -LiteralPath $cli) -or (Test-Path -LiteralPath $native)) { throw 'Output executables already exist. Choose a new output directory.' }
 New-Item -ItemType Directory -Path $destination -Force | Out-Null
-$backend = @('Pipeline.cs','PcmReader.cs','Recording.cs','ContainerReader.cs','Preview.cs','SequenceEvidence.cs','SequenceLoopMap.cs','BankSamples.cs','GuiWorker.cs','EditionGuard.cs','RuntimeLoopReview.cs','DmaReview.cs','DmaContinuity.cs','DmaPhaseEvidence.cs') | ForEach-Object { Join-Path $PSScriptRoot "backend\$_" }
+$backend = @('Pipeline.cs','MetadataServer.cs','PcmReader.cs','Recording.cs','ContainerReader.cs','Preview.cs','SequenceEvidence.cs','SequenceLoopMap.cs','BankSamples.cs','GuiWorker.cs','EditionGuard.cs','RuntimeLoopReview.cs','DmaReview.cs','DmaContinuity.cs','DmaPhaseEvidence.cs') | ForEach-Object { Join-Path $PSScriptRoot "backend\$_" }
 $containers = @('Formats.cs','Containers.cs','Audio.cs','Swd.cs','Pipeline.cs','Texts.cs') | ForEach-Object { Join-Path $PSScriptRoot "containers\$_" }
 $references = @('/reference:System.dll','/reference:System.Core.dll','/reference:System.Drawing.dll','/reference:System.Windows.Forms.dll','/reference:System.Web.Extensions.dll')
 $common = @('/nologo','/codepage:65001','/optimize+','/platform:x64') + $references

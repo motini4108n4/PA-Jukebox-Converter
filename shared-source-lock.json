@@ -1,10 +1,10 @@
 {
-  "PMD_GTI_ThirdParty_Python_Source.zip": {
-    "sha256": "81B43495AAF931CC98C883EF48E81323F80FE306D472CFEC64123E0FA0388F25",
-    "path": "corresponding-source/PMD_GTI_ThirdParty_Python_Source.zip"
-  },
   "PMD_GTI_Audio_Corresponding_Source.zip": {
     "sha256": "76FE0AC87C231CBFB0F5C56D6C3D5530C1B752F8BFB7AB7B2D4A698BE8D6DAA2",
     "path": "corresponding-source/PMD_GTI_Audio_Corresponding_Source.zip"
+  },
+  "Mutagen-1.48.1-Source-no-test-media.zip": {
+    "sha256": "0007DFF65E182546B78AA1138D89B61D4E054AB6C59BF7769A79224DD2DE99C0",
+    "path": "corresponding-source/Mutagen-1.48.1-Source-no-test-media.zip"
   }
 }
